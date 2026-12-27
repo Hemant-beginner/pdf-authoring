@@ -1,0 +1,97 @@
+{
+  "name": "editorial",
+  "style": "magazine",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait",
+    "margin": {
+      "top": 18,
+      "right": 16,
+      "bottom": 22,
+      "left": 16,
+      "gutter": 5
+    },
+    "bleed": 3
+  },
+  "grid": {
+    "columns": 3,
+    "gutter_mm": 5,
+    "baseline_mm": 4.4
+  },
+  "type": {
+    "body_pt": 10,
+    "ratio": 1.333,
+    "body_leading": 1.42,
+    "measure_ch": 58,
+    "families": {
+      "body": "Source Serif 4",
+      "label": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "display": 52,
+      "h1": 30,
+      "h2": 20,
+      "h3": 13.5,
+      "h4": 11,
+      "body": 10,
+      "small": 9,
+      "micro": 8
+    }
+  },
+  "colour": {
+    "paper": "#FFFFFF",
+    "ink": "#0E0E10",
+    "ink2": "#2E2E33",
+    "ink3": "#575760",
+    "rule": "#1A1A1A",
+    "tint": "#F2F0EC",
+    "primary": "#9A210C",
+    "h2": "#372A28",
+    "h3": "#9A210C",
+    "link": "#861501",
+    "cover_bg": "#0E0E10",
+    "cover_ink": "#FFFFFF",
+    "status": {
+      "info": "#14568C",
+      "success": "#1F6B3A",
+      "warning": "#8A5A00",
+      "critical": "#9B1C1C"
+    },
+    "bands": [
+      {
+        "name": "1 leading",
+        "hex": "#14532D"
+      },
+      {
+        "name": "2 strong",
+        "hex": "#3F6212"
+      },
+      {
+        "name": "3 fair",
+        "hex": "#8A5A00"
+      },
+      {
+        "name": "4 weak",
+        "hex": "#9A3412"
+      },
+      {
+        "name": "5 failing",
+        "hex": "#7F1D1D"
+      }
+    ],
+    "rule_strong": "#8C7C79"
+  },
+  "hierarchy": {
+    "h1": "ink",
+    "h2": "ink",
+    "h3": "h3",
+    "h4": "primary",
+    "h5": "ink3"
+  },
+  "furniture": {
+    "running_head": "section name in small caps with a 2pt accent rule",
+    "folio": "outer bottom in a filled box",
+    "rules": "heavy 2pt rules between sections"
+  }
+}

@@ -1,0 +1,3405 @@
+{
+ "schema": "pdf-authoring/template@1",
+ "note": "Writing templates for the pdf-authoring skill. Each entry is a complete skeleton: section order, the job of each section, a word budget, the evidence convention, the style and theme, and the checks that apply. 'pages' and 'words' are budgets, not limits to pad to.",
+ "fields": [
+  "Academic",
+  "Business",
+  "Editorial and publishing",
+  "Health and care",
+  "Personal and education",
+  "Policy and civic",
+  "Product and design",
+  "Technical"
+ ],
+ "templates": [
+  {
+   "id": "academic-empirical-paper",
+   "title": "Empirical research paper (IMRaD)",
+   "field": "Academic",
+   "use": "Report an original study so a reviewer can judge the claim and a reader can reproduce it.",
+   "reader": "Peer reviewers first, then researchers who will cite it.",
+   "pages": "8-12",
+   "words": 5500,
+   "style": "Research paper",
+   "theme": "paper",
+   "page": "A4 portrait, 1 or 2 columns",
+   "front": [
+    "Title, authors, affiliations, corresponding author, ORCID",
+    "Structured abstract: background, methods, results, conclusions (250 words)",
+    "Keywords: 5 to 8"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Introduction",
+     "job": "Move from the field's state to your question in four moves.",
+     "words": 800,
+     "fill": "The problem and why it matters; what is already known (with citations); the specific gap; the question and the contribution. No results here."
+    },
+    {
+     "n": "2",
+     "h": "Related work",
+     "job": "Position the study against the closest prior work.",
+     "words": 700,
+     "fill": "Group by approach, not by paper. End with what none of them do that you do."
+    },
+    {
+     "n": "3",
+     "h": "Methods",
+     "job": "Enough detail for an independent replication.",
+     "words": 1200,
+     "fill": "Design; participants or materials (inclusion, exclusion, n, power); instruments and measures; procedure; analysis plan; ethics approval and consent."
+    },
+    {
+     "n": "4",
+     "h": "Results",
+     "job": "Report what happened, in the order of the questions.",
+     "words": 1100,
+     "fill": "Descriptives first, then the primary analysis, then secondary. Every table and figure cited in order. Effect sizes with confidence intervals, not only p values."
+    },
+    {
+     "n": "5",
+     "h": "Discussion",
+     "job": "Interpret, compare, and bound the claim.",
+     "words": 1000,
+     "fill": "What the results mean; how they compare with prior work; mechanisms; limitations (design, sample, measurement); what would falsify the interpretation."
+    },
+    {
+     "n": "6",
+     "h": "Conclusion",
+     "job": "One paragraph a reader can quote.",
+     "words": 200,
+     "fill": "The finding, the condition under which it holds, and the next question. No new claims."
+    }
+   ],
+   "back": [
+    "References in the venue's style",
+    "Appendices: instruments, stimuli, full tables",
+    "Data and code availability statement",
+    "Author contributions, funding, competing interests"
+   ],
+   "furniture": [
+    "Running head: short title",
+    "Folio bottom centre",
+    "Figure captions below, table captions above",
+    "Numbered sections 1, 1.1"
+   ],
+   "evidence": "Numbered citations to primary sources; every empirical claim traceable to a table, a figure or a cited study; state the sample and the year for every borrowed number.",
+   "gates": [
+    "Abstract is structured and within the venue's word limit",
+    "Every figure and table cited in the text, in order",
+    "Ethics statement present",
+    "Limitations section names at least three real limitations",
+    "Reference list matches in-text citations exactly"
+   ],
+   "sources": [
+    "https://www.icmje.org/recommendations/",
+    "https://apastyle.apa.org/style-grammar-guidelines/paper-format",
+    "https://www.nature.com/nature/for-authors/formatting-guide"
+   ]
+  },
+  {
+   "id": "academic-systematic-review",
+   "title": "Systematic review (PRISMA 2020)",
+   "field": "Academic",
+   "use": "Answer a defined question by finding, appraising and synthesising all eligible evidence.",
+   "reader": "Reviewers, guideline panels, clinicians or policymakers who need the whole evidence base.",
+   "pages": "12-25",
+   "words": 8000,
+   "style": "Research paper",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title stating population, intervention, comparator, outcome",
+    "Structured abstract",
+    "Registration number and protocol DOI",
+    "Keywords"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Introduction",
+     "job": "Justify the review and state the question.",
+     "words": 700,
+     "fill": "Why the question matters; what existing reviews miss; the PICO question; the review's contribution."
+    },
+    {
+     "n": "2",
+     "h": "Methods",
+     "job": "Everything a reader needs to repeat the search.",
+     "words": 1600,
+     "fill": "Protocol and registration; eligibility criteria; information sources and dates; full search strategy per database; selection process and reviewers; data items; risk-of-bias tool; effect measures; synthesis method; certainty assessment."
+    },
+    {
+     "n": "3",
+     "h": "Results",
+     "job": "From records to findings, with numbers that reconcile.",
+     "words": 3000,
+     "fill": "Study selection with a PRISMA flow diagram (identified, screened, excluded with reasons, included); characteristics of included studies in a table; risk of bias; results of syntheses with forest plots; certainty of evidence."
+    },
+    {
+     "n": "4",
+     "h": "Discussion",
+     "job": "What the evidence supports, and what it does not.",
+     "words": 1200,
+     "fill": "Main findings; certainty; comparison with other reviews; limitations of the evidence and of the review process; implications for practice and research."
+    },
+    {
+     "n": "5",
+     "h": "Conclusion",
+     "job": "The answer, with its confidence level.",
+     "words": 200,
+     "fill": "One paragraph."
+    }
+   ],
+   "back": [
+    "PRISMA 2020 checklist with page numbers",
+    "Full search strategies",
+    "Excluded studies with reasons",
+    "Data extraction form",
+    "Funding and conflicts"
+   ],
+   "furniture": [
+    "Running head: review short title",
+    "Folio bottom centre",
+    "Flow diagram as Figure 1",
+    "Evidence tables in landscape appendix if wide"
+   ],
+   "evidence": "PRISMA 2020 items 1 to 27; every count in the flow diagram reconciles; GRADE or equivalent certainty rating for each outcome.",
+   "gates": [
+    "PRISMA checklist complete and page-referenced",
+    "Flow diagram numbers add up",
+    "Search strategy reproducible with dates",
+    "Risk of bias assessed for every included study",
+    "Certainty rated for every outcome"
+   ],
+   "sources": [
+    "https://www.prisma-statement.org/",
+    "https://www.equator-network.org/"
+   ]
+  },
+  {
+   "id": "academic-case-report",
+   "title": "Clinical case report (CARE)",
+   "field": "Academic",
+   "use": "Describe one case that changes what a clinician would do next time.",
+   "reader": "Clinicians in the specialty; reviewers checking consent and novelty.",
+   "pages": "4-6",
+   "words": 2000,
+   "style": "Research paper",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title: the diagnosis, the intervention and the outcome",
+    "Keywords",
+    "Abstract: what is unique, what it adds",
+    "Patient consent statement"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Introduction",
+     "job": "Why this case is worth a reader's ten minutes.",
+     "words": 300,
+     "fill": "The condition, its usual course, and the specific reason this case is not ordinary."
+    },
+    {
+     "n": "2",
+     "h": "Patient information",
+     "job": "De-identified demographics and history.",
+     "words": 300,
+     "fill": "Age band, sex, chief complaint, history, comorbidities, relevant family and social history. No identifiers."
+    },
+    {
+     "n": "3",
+     "h": "Clinical findings",
+     "job": "What the examination showed.",
+     "words": 250,
+     "fill": "Physical findings, relevant negatives, baseline measurements."
+    },
+    {
+     "n": "4",
+     "h": "Timeline",
+     "job": "The case as a dated sequence.",
+     "words": 200,
+     "fill": "A table or figure with dates, events and interventions. This is the section reviewers look at first."
+    },
+    {
+     "n": "5",
+     "h": "Diagnostic assessment",
+     "job": "How the diagnosis was reached and what else was considered.",
+     "words": 350,
+     "fill": "Tests with values and reference ranges, differential, the reasoning that discriminated."
+    },
+    {
+     "n": "6",
+     "h": "Therapeutic intervention",
+     "job": "Exactly what was done.",
+     "words": 350,
+     "fill": "Drug, dose, route, duration; procedure details; changes and why."
+    },
+    {
+     "n": "7",
+     "h": "Follow-up and outcomes",
+     "job": "What happened, measured.",
+     "words": 300,
+     "fill": "Timeline of response, adverse events, patient-assessed outcomes."
+    },
+    {
+     "n": "8",
+     "h": "Discussion",
+     "job": "What this case adds, and its limits.",
+     "words": 600,
+     "fill": "Strengths and limitations of the evidence a single case provides; comparison with the literature; the clinical message."
+    },
+    {
+     "n": "9",
+     "h": "Patient perspective",
+     "job": "The patient's own account, if offered.",
+     "words": 150,
+     "fill": "Quoted with consent."
+    }
+   ],
+   "back": [
+    "Informed consent statement",
+    "References",
+    "CARE checklist"
+   ],
+   "furniture": [
+    "Running head: short title",
+    "Timeline as a figure, not a paragraph",
+    "Folio bottom centre"
+   ],
+   "evidence": "CARE 2013 items; every clinical claim dated; no identifiable detail; consent documented.",
+   "gates": [
+    "CARE checklist complete",
+    "No identifying information anywhere, including images",
+    "Timeline figure present",
+    "Consent statement present",
+    "Discussion names the limits of a single case"
+   ],
+   "sources": [
+    "https://www.care-statement.org/",
+    "https://www.equator-network.org/"
+   ]
+  },
+  {
+   "id": "academic-literature-review",
+   "title": "Literature review (narrative or critical)",
+   "field": "Academic",
+   "use": "Map what is known about a question and say what should be studied next.",
+   "reader": "Researchers entering the area, and reviewers of a grant or thesis.",
+   "pages": "8-15",
+   "words": 6000,
+   "style": "Research paper",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title",
+    "Abstract",
+    "Scope statement: years, databases, inclusion logic"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Introduction",
+     "job": "Define the question and the boundary.",
+     "words": 600,
+     "fill": "The question, why it matters, what is in scope and out, and the review's organising idea."
+    },
+    {
+     "n": "2",
+     "h": "Method",
+     "job": "How the literature was found and selected.",
+     "words": 600,
+     "fill": "Databases, search strings, dates, inclusion and exclusion, how many records, how themes were derived. A table of sources."
+    },
+    {
+     "n": "3",
+     "h": "Thematic synthesis",
+     "job": "The body: 3 to 6 themes, each an argument.",
+     "words": 3500,
+     "fill": "Each theme: what the studies show, where they disagree, what explains the disagreement (method, sample, measure), and the strength of the evidence."
+    },
+    {
+     "n": "4",
+     "h": "Gaps and agenda",
+     "job": "What is missing and what to do about it.",
+     "words": 800,
+     "fill": "Three to five specific gaps, each with a study design that would close it."
+    },
+    {
+     "n": "5",
+     "h": "Conclusion",
+     "job": "The state of knowledge in one paragraph.",
+     "words": 200,
+     "fill": ""
+    }
+   ],
+   "back": [
+    "Full reference list",
+    "Table of included studies: design, sample, measure, finding",
+    "Search strategy appendix"
+   ],
+   "furniture": [
+    "Running head with the theme name",
+    "Folio bottom centre",
+    "Theme headings as H2, studies as H3"
+   ],
+   "evidence": "Every claim about the literature cites the study; disagreements are attributed to method, not to authors' competence; no study counted twice.",
+   "gates": [
+    "Scope statement matches what is actually reviewed",
+    "Every included study appears in the table",
+    "Gaps are specific and actionable",
+    "No claim without a citation"
+   ],
+   "sources": [
+    "https://www.equator-network.org/",
+    "https://apastyle.apa.org/style-grammar-guidelines/paper-format"
+   ]
+  },
+  {
+   "id": "academic-grant-proposal",
+   "title": "Grant proposal",
+   "field": "Academic",
+   "use": "Convince a panel that the question matters, the plan will answer it, and you can deliver.",
+   "reader": "A multidisciplinary review panel, most of whom are not in your subfield.",
+   "pages": "10-25",
+   "words": 7000,
+   "style": "Research paper",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title",
+    "Applicant and institution",
+    "Summary for a non-specialist (200 words)",
+    "Amount requested and duration"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Significance",
+     "job": "Why this question, why now.",
+     "words": 1200,
+     "fill": "The problem, the cost of not knowing, the gap, and what changes if the work succeeds."
+    },
+    {
+     "n": "2",
+     "h": "Innovation",
+     "job": "What is new, precisely.",
+     "words": 600,
+     "fill": "Conceptual, methodological or empirical novelty, stated against the closest existing work."
+    },
+    {
+     "n": "3",
+     "h": "Approach",
+     "job": "Aims, design and analysis that a reviewer can audit.",
+     "words": 2500,
+     "fill": "Two or three aims, each with hypothesis, design, sample, measures, analysis and the result that would falsify it. Include a timeline figure and a risk table with mitigations."
+    },
+    {
+     "n": "4",
+     "h": "Feasibility and environment",
+     "job": "Evidence you can do it.",
+     "words": 700,
+     "fill": "Preliminary data, team roles, facilities, access to participants or data."
+    },
+    {
+     "n": "5",
+     "h": "Budget justification",
+     "job": "Every line explained by the work it pays for.",
+     "words": 500,
+     "fill": "Personnel, equipment, consumables, travel, dissemination. No unexplained lump sums."
+    },
+    {
+     "n": "6",
+     "h": "Ethics and data management",
+     "job": "Approvals and how data will be handled.",
+     "words": 500,
+     "fill": "Ethics approval or exemption, consent, data storage, sharing plan, retention."
+    }
+   ],
+   "back": [
+    "References",
+    "Biosketches",
+    "Letters of support",
+    "Timeline Gantt",
+    "Risk register"
+   ],
+   "furniture": [
+    "Running head with the scheme name and applicant",
+    "Folio bottom centre",
+    "Aims numbered 1, 2, 3 with matching headings"
+   ],
+   "evidence": "Every claim about the state of the art cited; preliminary data labelled as preliminary; budget arithmetic shown.",
+   "gates": [
+    "Summary readable by a non-specialist",
+    "Every aim has a design, an analysis and a falsifier",
+    "Timeline matches the budget period",
+    "Page and word limits respected",
+    "Ethics and data statements present"
+   ],
+   "sources": [
+    "https://grants.nih.gov/grants/how-to-apply-application-guide.htm",
+    "https://www.equator-network.org/"
+   ]
+  },
+  {
+   "id": "academic-thesis-chapter",
+   "title": "Thesis or dissertation chapter",
+   "field": "Academic",
+   "use": "One argument, fully evidenced, as part of a longer work.",
+   "reader": "Examiners who will read the whole thesis and check that chapters cohere.",
+   "pages": "20-40",
+   "words": 10000,
+   "style": "Monograph",
+   "theme": "book",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Chapter number and title",
+    "Chapter abstract (150 words)",
+    "A one-paragraph bridge from the previous chapter"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Introduction",
+     "job": "What this chapter argues and how it fits the thesis.",
+     "words": 800,
+     "fill": "The chapter question, its place in the overall argument, and the chapter's structure in one paragraph."
+    },
+    {
+     "n": "2",
+     "h": "Literature and framework",
+     "job": "The part of the field this chapter uses.",
+     "words": 2500,
+     "fill": "Only the work this chapter engages; the analytical framework and why it fits."
+    },
+    {
+     "n": "3",
+     "h": "Method",
+     "job": "What was done and why it is adequate.",
+     "words": 2000,
+     "fill": "Design, data, sample, instruments, analysis, validity threats."
+    },
+    {
+     "n": "4",
+     "h": "Findings",
+     "job": "The evidence, organised by the argument.",
+     "words": 3500,
+     "fill": "Each finding with its evidence; tables and figures; the disconfirming cases, not only the supporting ones."
+    },
+    {
+     "n": "5",
+     "h": "Discussion",
+     "job": "What the findings mean for the thesis claim.",
+     "words": 1500,
+     "fill": "Interpretation, comparison, limitations, and what the next chapter does."
+    }
+   ],
+   "back": [
+    "Chapter endnotes or footnotes",
+    "References for the chapter",
+    "Appendix items specific to this chapter"
+   ],
+   "furniture": [
+    "Running head: chapter title on the recto, thesis short title on the verso",
+    "Folio outer bottom",
+    "Chapter opener with a drop folio",
+    "Numbered 3.1, 3.1.1"
+   ],
+   "evidence": "Consistent citation style through the whole thesis; page references to the appendix for every dataset; no claim that the data cannot support.",
+   "gates": [
+    "Chapter answers the question it opens with",
+    "Every figure numbered and cited",
+    "Limitations stated",
+    "Cross-references to other chapters correct",
+    "Style identical to the other chapters"
+   ],
+   "sources": [
+    "https://apastyle.apa.org/style-grammar-guidelines/paper-format",
+    "https://www.icmje.org/recommendations/"
+   ]
+  },
+  {
+   "id": "academic-conference-poster",
+   "title": "Conference poster",
+   "field": "Academic",
+   "use": "Get a reader from across the room, then hold them for ninety seconds.",
+   "reader": "Conference attendees walking past, then a small group at the session.",
+   "pages": "1",
+   "words": 500,
+   "style": "Portfolio",
+   "theme": "editorial",
+   "page": "A0 portrait (841 x 1189mm), 3 columns",
+   "front": [
+    "Title in 72pt or more",
+    "Authors and institutions",
+    "A one-line takeaway under the title",
+    "QR code to the paper or data"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Question",
+     "job": "One sentence a passer-by can read at 3 metres.",
+     "words": 60,
+     "fill": "The question, in plain language, at 28pt or more."
+    },
+    {
+     "n": "2",
+     "h": "Why it matters",
+     "job": "Two sentences of context.",
+     "words": 80,
+     "fill": "The problem and the gap."
+    },
+    {
+     "n": "3",
+     "h": "Method",
+     "job": "A diagram, not a paragraph.",
+     "words": 80,
+     "fill": "Participants, design, measures, analysis, as a flow diagram."
+    },
+    {
+     "n": "4",
+     "h": "Results",
+     "job": "Two figures that carry the finding.",
+     "words": 60,
+     "fill": "The primary result as the largest figure; one secondary. Axis labels at 18pt or more."
+    },
+    {
+     "n": "5",
+     "h": "Conclusion",
+     "job": "Three bullets, each under 12 words.",
+     "words": 60,
+     "fill": "What to do differently, and what is next."
+    },
+    {
+     "n": "6",
+     "h": "Contact and funding",
+     "job": "How to reach you and who paid.",
+     "words": 40,
+     "fill": "Email, QR code, funder logos at a consistent size."
+    }
+   ],
+   "back": [
+    "References in 18pt at the foot, five maximum"
+   ],
+   "furniture": [
+    "Column rules only if they aid reading",
+    "No folio",
+    "Logo strip at the foot, aligned to the grid"
+   ],
+   "evidence": "Every number in a figure also stated in text at 18pt or more; no citation without a reference at the foot.",
+   "gates": [
+    "Body text 24pt or more, headings 36pt or more",
+    "Readable at 3 metres (print it at A4 to test)",
+    "Two figures maximum",
+    "No paragraph longer than 60 words",
+    "QR code tested on a phone"
+   ],
+   "sources": [
+    "https://www.nature.com/nature/for-authors/formatting-guide",
+    "https://www.icmje.org/recommendations/"
+   ]
+  },
+  {
+   "id": "academic-registered-report",
+   "title": "Registered report",
+   "field": "Academic",
+   "use": "Get the design accepted before the data exist, so the result cannot be the reason for publication.",
+   "reader": "Reviewers at stage 1, then the same reviewers at stage 2.",
+   "pages": "10-20",
+   "words": 7000,
+   "style": "Research paper",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title",
+    "Stage label: Stage 1 (pre-data) or Stage 2 (post-data)",
+    "Abstract",
+    "Registration DOI"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Introduction",
+     "job": "The question and why it is worth pre-registering.",
+     "words": 1200,
+     "fill": "Background, gap, hypotheses stated as predictions with direction."
+    },
+    {
+     "n": "2",
+     "h": "Methods",
+     "job": "The full design, fixed in advance.",
+     "words": 2500,
+     "fill": "Sample size and power calculation, stopping rule, randomisation, blinding, measures, exclusions, procedure."
+    },
+    {
+     "n": "3",
+     "h": "Analysis plan",
+     "job": "Every test, named before the data.",
+     "words": 1500,
+     "fill": "Primary and secondary outcomes, model specification, covariates, multiple-comparison correction, missing-data handling, robustness checks, and what counts as support for each hypothesis."
+    },
+    {
+     "n": "4",
+     "h": "Pilot data",
+     "job": "Feasibility evidence, not a result.",
+     "words": 600,
+     "fill": "Recruitment rate, task comprehension, measure reliability; labelled as pilot and not used for hypothesis tests."
+    },
+    {
+     "n": "5",
+     "h": "Results and discussion",
+     "job": "Stage 2 only, added without changing stage 1.",
+     "words": 2500,
+     "fill": "Results exactly as pre-specified, then exploratory analyses clearly separated, then discussion."
+    }
+   ],
+   "back": [
+    "Stage 1 protocol as accepted, unchanged",
+    "Deviations log with dates and reasons",
+    "Data and code availability"
+   ],
+   "furniture": [
+    "Stage label on the cover and in the running head",
+    "Folio bottom centre",
+    "Pre-registered sections visually marked as fixed"
+   ],
+   "evidence": "Every hypothesis maps to one named analysis; deviations reported with dates; exploratory and confirmatory results never mixed.",
+   "gates": [
+    "Each hypothesis has a stated analysis and a stated falsifier",
+    "Power calculation shown",
+    "Deviations logged",
+    "Stage 2 changes to stage 1 visible in a diff table"
+   ],
+   "sources": [
+    "https://www.equator-network.org/",
+    "https://www.icmje.org/recommendations/"
+   ]
+  },
+  {
+   "id": "tech-design-doc",
+   "title": "Technical design document",
+   "field": "Technical",
+   "use": "Get agreement on a design before code, and leave a record of why it is shaped that way.",
+   "reader": "Engineers who will implement or maintain it, and reviewers who must approve it.",
+   "pages": "6-15",
+   "words": 4000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, status (draft, in review, accepted, superseded), author, reviewers",
+    "One-paragraph summary",
+    "Decision requested, if the document is asking for one"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Summary",
+     "job": "The design in five sentences.",
+     "words": 150,
+     "fill": "What is being built, for whom, and the shape of the solution."
+    },
+    {
+     "n": "2",
+     "h": "Motivation",
+     "job": "Why now, and what fails without it.",
+     "words": 400,
+     "fill": "The current behaviour, its cost, the requirement that forces a change."
+    },
+    {
+     "n": "3",
+     "h": "Goals and non-goals",
+     "job": "The boundary of the design.",
+     "words": 300,
+     "fill": "Numbered goals with success measures; explicit non-goals, because scope creep starts here."
+    },
+    {
+     "n": "4",
+     "h": "Proposed design",
+     "job": "The design at two levels: the idea, then the detail.",
+     "words": 1500,
+     "fill": "Guide-level explanation for a new engineer; reference-level explanation with components, data model, APIs, failure modes, and a diagram."
+    },
+    {
+     "n": "5",
+     "h": "Alternatives considered",
+     "job": "Prove the design was chosen, not defaulted to.",
+     "words": 600,
+     "fill": "Two or three real alternatives, each with why it was rejected. Include doing nothing."
+    },
+    {
+     "n": "6",
+     "h": "Drawbacks and risks",
+     "job": "What this design costs.",
+     "words": 400,
+     "fill": "Complexity, performance, operational burden, migration pain, lock-in. Each with a mitigation."
+    },
+    {
+     "n": "7",
+     "h": "Rollout and migration",
+     "job": "How it lands without an outage.",
+     "words": 500,
+     "fill": "Phases, feature flags, backfill, rollback plan, observability, and who is on call."
+    },
+    {
+     "n": "8",
+     "h": "Unresolved questions",
+     "job": "What reviewers must settle.",
+     "words": 200,
+     "fill": "Numbered questions with the decision owner and a deadline."
+    }
+   ],
+   "back": [
+    "Appendix: API sketches, schema, capacity arithmetic, benchmark data"
+   ],
+   "furniture": [
+    "Status and version in the running head",
+    "Folio bottom right",
+    "Decision log table if the document is long-lived"
+   ],
+   "evidence": "Every performance claim measured or labelled as an estimate; every requirement traced to a goal; no invented benchmark numbers.",
+   "gates": [
+    "Non-goals stated",
+    "Alternatives include doing nothing",
+    "Rollback plan present",
+    "Every unresolved question has an owner",
+    "Diagram has a caption and a stated grammar"
+   ],
+   "sources": [
+    "https://www.rfc-editor.org/rfc/rfc7322",
+    "https://developers.google.com/style",
+    "https://c4model.com/"
+   ]
+  },
+  {
+   "id": "tech-adr-set",
+   "title": "Architecture decision records (ADR set)",
+   "field": "Technical",
+   "use": "Record each architectural decision, its context and its consequences, so the reasoning survives the team.",
+   "reader": "Future engineers and reviewers who need to know why the system is the way it is.",
+   "pages": "2-20",
+   "words": 2500,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Cover with the decision log: number, title, status, date",
+    "One-paragraph scope: which system, which period"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Decision log",
+     "job": "Every decision in one table.",
+     "words": 200,
+     "fill": "ID, title, status (proposed, accepted, deprecated, superseded by ADR-nnn), date, owner."
+    },
+    {
+     "n": "2",
+     "h": "ADR template",
+     "job": "One page per decision, identical every time.",
+     "words": 0,
+     "fill": "Title; Status; Context (the forces at play, including constraints and numbers); Decision (active voice: we will...); Consequences (what becomes easier, what becomes harder, what we now owe)."
+    },
+    {
+     "n": "3",
+     "h": "Each decision",
+     "job": "One ADR per decision, numbered ADR-001 onward.",
+     "words": 300,
+     "fill": "Never rewrite an accepted ADR. Supersede it with a new one and link both ways."
+    }
+   ],
+   "back": [
+    "Index by status",
+    "Links to the design doc and the code"
+   ],
+   "furniture": [
+    "ADR number and status in the running head",
+    "Folio bottom right",
+    "One ADR starts on a new page"
+   ],
+   "evidence": "Each consequence named concretely (a cost, a constraint, a follow-up task); no decision without a context that explains the forces.",
+   "gates": [
+    "Every ADR has a status and a date",
+    "Superseded ADRs link to their replacement",
+    "Consequences include at least one negative",
+    "Template identical across ADRs"
+   ],
+   "sources": [
+    "https://adr.github.io/",
+    "https://c4model.com/"
+   ]
+  },
+  {
+   "id": "tech-api-reference",
+   "title": "API reference",
+   "field": "Technical",
+   "use": "Let a developer make a correct call without reading the source.",
+   "reader": "Developers integrating the API, often under time pressure.",
+   "pages": "10-60",
+   "words": 6000,
+   "style": "Datasheet",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, version, base URL",
+    "Authentication in one paragraph",
+    "Changelog link and deprecation policy"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Overview",
+     "job": "What the API does and its model.",
+     "words": 400,
+     "fill": "Resources, the object graph, the identifier scheme, idempotency rules."
+    },
+    {
+     "n": "2",
+     "h": "Authentication",
+     "job": "Exactly how to authenticate.",
+     "words": 300,
+     "fill": "Scheme, token lifetime, scopes, rotation, and a working example request."
+    },
+    {
+     "n": "3",
+     "h": "Conventions",
+     "job": "Rules that apply to every endpoint.",
+     "words": 400,
+     "fill": "Pagination, filtering, sorting, rate limits with headers, error envelope, versioning, timestamps and time zones."
+    },
+    {
+     "n": "4",
+     "h": "Errors",
+     "job": "A table of codes and what to do about each.",
+     "words": 300,
+     "fill": "HTTP status, machine code, message, retryable yes/no, and the fix."
+    },
+    {
+     "n": "5",
+     "h": "Endpoints",
+     "job": "One block per endpoint, same order every time.",
+     "words": 4000,
+     "fill": "Method and path; description; path and query parameters in a table (name, type, required, default, description); request body with a schema and an example; response with a schema and an example; errors specific to the endpoint; rate limit."
+    },
+    {
+     "n": "6",
+     "h": "Webhooks and events",
+     "job": "If the API pushes, say how.",
+     "words": 400,
+     "fill": "Event types, payload, signature verification, retry policy, ordering."
+    }
+   ],
+   "back": [
+    "Full schema appendix",
+    "SDK links",
+    "Deprecation schedule"
+   ],
+   "furniture": [
+    "Version in the running head",
+    "Method and path as H3, in mono",
+    "Folio bottom right"
+   ],
+   "evidence": "Every parameter has a type and a required flag; every example is a real, runnable request; response examples match the schema.",
+   "gates": [
+    "Every endpoint has request and response examples",
+    "Every parameter typed and described",
+    "Error table covers every documented error",
+    "Version and base URL on the cover",
+    "Code samples tested"
+   ],
+   "sources": [
+    "https://spec.openapis.org/oas/latest.html",
+    "https://developers.google.com/style"
+   ]
+  },
+  {
+   "id": "tech-user-guide",
+   "title": "User guide (Diataxis)",
+   "field": "Technical",
+   "use": "Take a user from never having installed it to doing their work, and give them a place to look things up.",
+   "reader": "Users of the product, in three modes: learning, doing a task, checking a fact.",
+   "pages": "20-60",
+   "words": 8000,
+   "style": "Manual",
+   "theme": "brief",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title and version",
+    "Who this guide is for and what it assumes",
+    "Contents with page numbers"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Tutorial: your first result",
+     "job": "Learning by doing, with no choices to make.",
+     "words": 1200,
+     "fill": "One path, from install to a working result. Every step has the exact command or click, and the expected output."
+    },
+    {
+     "n": "2",
+     "h": "How-to guides",
+     "job": "One page per real task.",
+     "words": 3000,
+     "fill": "Title states the goal ('Export a report as PDF'). Preconditions; numbered steps; what success looks like; what to do when it fails."
+    },
+    {
+     "n": "3",
+     "h": "Reference",
+     "job": "Lookup, not reading.",
+     "words": 2500,
+     "fill": "Settings, flags, fields, limits, error messages, in tables. Complete, consistent, no narrative."
+    },
+    {
+     "n": "4",
+     "h": "Explanation",
+     "job": "Why it works this way.",
+     "words": 1200,
+     "fill": "Concepts, architecture, trade-offs, and the model the user needs to predict behaviour."
+    }
+   ],
+   "back": [
+    "Troubleshooting table: symptom, cause, fix",
+    "Glossary",
+    "Version history"
+   ],
+   "furniture": [
+    "Chapter number and title in the running head",
+    "Folio outer bottom",
+    "Step numbers in the inner margin",
+    "Callouts: note, warning, stop"
+   ],
+   "evidence": "Every instruction tested on a clean install; every screenshot current; no step that assumes unstated knowledge.",
+   "gates": [
+    "Tutorial works from a clean install",
+    "Every how-to has a success criterion",
+    "Reference is complete against the settings list",
+    "No marketing language",
+    "Screenshots at current version"
+   ],
+   "sources": [
+    "https://diataxis.fr/",
+    "https://developers.google.com/style",
+    "https://learn.microsoft.com/en-us/style-guide/welcome/"
+   ]
+  },
+  {
+   "id": "tech-runbook-sop",
+   "title": "Runbook or standard operating procedure",
+   "field": "Technical",
+   "use": "Let someone who did not write it perform the procedure correctly, including when it goes wrong.",
+   "reader": "An on-call engineer or operator, under pressure, possibly at 3am.",
+   "pages": "4-12",
+   "words": 2500,
+   "style": "Manual",
+   "theme": "brief",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, service, owner, last reviewed date, review cadence",
+    "When to use this runbook, and when not to"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Purpose and scope",
+     "job": "What this procedure does and where it stops.",
+     "words": 200,
+     "fill": "The operation, the systems touched, the blast radius."
+    },
+    {
+     "n": "2",
+     "h": "Prerequisites",
+     "job": "What must be true before step 1.",
+     "words": 200,
+     "fill": "Access, tools, versions, backups, a change ticket, a second person."
+    },
+    {
+     "n": "3",
+     "h": "Procedure",
+     "job": "Numbered steps, each with a verification.",
+     "words": 1200,
+     "fill": "One action per step; exact command in mono; expected output; what to do if the output differs. No step combines two actions."
+    },
+    {
+     "n": "4",
+     "h": "Verification",
+     "job": "How you know it worked.",
+     "words": 300,
+     "fill": "Checks with expected values, and where to look (dashboard, log, endpoint)."
+    },
+    {
+     "n": "5",
+     "h": "Rollback",
+     "job": "How to undo it, step by step.",
+     "words": 400,
+     "fill": "The reverse procedure, its own verification, and the point of no return."
+    },
+    {
+     "n": "6",
+     "h": "Escalation",
+     "job": "Who to wake, and when.",
+     "words": 200,
+     "fill": "Thresholds, contacts by role, what to include in the page."
+    }
+   ],
+   "back": [
+    "Change log with dates and authors",
+    "Related runbooks",
+    "Known failure modes"
+   ],
+   "furniture": [
+    "Last reviewed date in the running head",
+    "Folio bottom right",
+    "Warnings in a bordered callout, never inline"
+   ],
+   "evidence": "Every command copy-pasteable; every expected output shown; the procedure tested end to end by someone other than the author.",
+   "gates": [
+    "A second person completed it from the document alone",
+    "Every step has a verification",
+    "Rollback tested",
+    "Escalation contacts current",
+    "Review date within the cadence"
+   ],
+   "sources": [
+    "https://sre.google/sre-book/postmortem-culture/",
+    "https://csrc.nist.gov/pubs/sp/800/115/final"
+   ]
+  },
+  {
+   "id": "tech-incident-postmortem",
+   "title": "Incident postmortem",
+   "field": "Technical",
+   "use": "Turn an incident into changed systems, not a blamed person.",
+   "reader": "Engineering leadership and the teams who own the affected systems.",
+   "pages": "4-10",
+   "words": 2500,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title: date and short description",
+    "Severity, duration, customer impact in one line",
+    "Status: draft, reviewed, actions closed"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Summary",
+     "job": "What happened, in five sentences, for someone who was not there.",
+     "words": 150,
+     "fill": "The failure, the impact, the duration, the cause, the fix."
+    },
+    {
+     "n": "2",
+     "h": "Impact",
+     "job": "Quantified, in the reader's units.",
+     "words": 250,
+     "fill": "Users affected, requests failed, revenue, data loss, SLA breach, support tickets."
+    },
+    {
+     "n": "3",
+     "h": "Timeline",
+     "job": "A dated table in UTC.",
+     "words": 400,
+     "fill": "Detection, acknowledgement, diagnosis, mitigation, resolution, follow-up. Include the times things went wrong, not only the fix."
+    },
+    {
+     "n": "4",
+     "h": "Root causes",
+     "job": "Contributing factors, plural.",
+     "words": 500,
+     "fill": "The technical trigger and the conditions that let it happen: missing test, unclear ownership, alerting gap, deploy process. No individual named as a cause."
+    },
+    {
+     "n": "5",
+     "h": "Detection and response",
+     "job": "How it was found, and how fast.",
+     "words": 300,
+     "fill": "What alerted, what did not, time to detect, time to mitigate, what slowed the response."
+    },
+    {
+     "n": "6",
+     "h": "What went well",
+     "job": "Reinforce what worked.",
+     "words": 200,
+     "fill": "Specific behaviours, not generic praise."
+    },
+    {
+     "n": "7",
+     "h": "Action items",
+     "job": "Each with an owner, a date and a tracker link.",
+     "words": 300,
+     "fill": "Prevent, detect, mitigate. Every action has one owner and a due date. Actions with no owner are wishes."
+    }
+   ],
+   "back": [
+    "Appendix: logs, graphs, chat excerpts with timestamps"
+   ],
+   "furniture": [
+    "Severity and date in the running head",
+    "Folio bottom right",
+    "Timeline as a table, not prose"
+   ],
+   "evidence": "Every claim about the incident traceable to a log or a graph; times in UTC with the zone stated; impact numbers sourced.",
+   "gates": [
+    "No blame language",
+    "Timeline in UTC with zones",
+    "Every action has an owner and a date",
+    "Impact quantified",
+    "Contributing factors, not a single root cause"
+   ],
+   "sources": [
+    "https://sre.google/sre-book/postmortem-culture/"
+   ]
+  },
+  {
+   "id": "tech-test-plan-report",
+   "title": "Test plan and test report",
+   "field": "Technical",
+   "use": "Say what will be tested, then say what was found, with enough detail to trust the conclusion.",
+   "reader": "Engineering leads, QA, auditors, and the release approver.",
+   "pages": "8-20",
+   "words": 4000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, build or version under test, date, environment",
+    "Scope and out of scope",
+    "Approval and sign-off block"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Scope",
+     "job": "What is and is not tested.",
+     "words": 300,
+     "fill": "Features, interfaces, platforms, data volumes, and the explicit exclusions with reasons."
+    },
+    {
+     "n": "2",
+     "h": "Strategy",
+     "job": "How the risk is covered.",
+     "words": 600,
+     "fill": "Levels (unit, integration, system, acceptance), types (functional, performance, security, accessibility), techniques, and the risk each addresses."
+    },
+    {
+     "n": "3",
+     "h": "Environment and data",
+     "job": "Where it ran and with what.",
+     "words": 300,
+     "fill": "Versions, configuration, test data provenance, isolation."
+    },
+    {
+     "n": "4",
+     "h": "Cases",
+     "job": "A matrix, not a list of prose.",
+     "words": 1200,
+     "fill": "ID, requirement, precondition, steps, expected, actual, status. Traceability to requirements."
+    },
+    {
+     "n": "5",
+     "h": "Results",
+     "job": "Pass, fail, blocked, not run, with numbers.",
+     "words": 600,
+     "fill": "Coverage against requirements, defect counts by severity, and the exit criteria verdict."
+    },
+    {
+     "n": "6",
+     "h": "Defects",
+     "job": "Each with reproduction and severity.",
+     "words": 600,
+     "fill": "ID, title, severity, steps, expected, actual, environment, status, owner."
+    },
+    {
+     "n": "7",
+     "h": "Conclusion",
+     "job": "Ship or do not ship, with the evidence.",
+     "words": 200,
+     "fill": "Exit criteria met or not, residual risk, and what is deferred."
+    }
+   ],
+   "back": [
+    "Appendix: full case list, logs, performance graphs, environment manifest"
+   ],
+   "furniture": [
+    "Build number in the running head",
+    "Folio bottom right",
+    "Status chips using the band colours with text labels"
+   ],
+   "evidence": "Every case traceable to a requirement; every defect reproducible; every number counted, not estimated.",
+   "gates": [
+    "Exit criteria stated and assessed",
+    "Every requirement has at least one case",
+    "Defect severities defined",
+    "Environment reproducible",
+    "No unqualified pass"
+   ],
+   "sources": [
+    "https://www.iso.org/standard/81291.html",
+    "https://csrc.nist.gov/pubs/sp/800/115/final"
+   ]
+  },
+  {
+   "id": "tech-security-assessment",
+   "title": "Security assessment report",
+   "field": "Technical",
+   "use": "Report what was tested, what was found, how bad it is, and what to fix first.",
+   "reader": "The system owner, the security team, and an auditor who may be adversarial.",
+   "pages": "10-30",
+   "words": 5000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, target, assessment window, classification",
+    "Scope and rules of engagement",
+    "Assessor and authorisation reference"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Executive summary",
+     "job": "The risk in business terms.",
+     "words": 400,
+     "fill": "Overall posture, the two or three findings that matter, and the decision the reader must make."
+    },
+    {
+     "n": "2",
+     "h": "Scope and methodology",
+     "job": "What was tested and how, per NIST SP 800-115 phases.",
+     "words": 500,
+     "fill": "Targets, exclusions, techniques (review, target identification, service enumeration, vulnerability analysis, exploitation), tools with versions, constraints."
+    },
+    {
+     "n": "3",
+     "h": "Findings summary",
+     "job": "A table sorted by severity.",
+     "words": 200,
+     "fill": "ID, title, severity, CVSS vector and score, affected asset, status."
+    },
+    {
+     "n": "4",
+     "h": "Detailed findings",
+     "job": "One block per finding, same structure every time.",
+     "words": 2500,
+     "fill": "Description; affected component; evidence (request, response, screenshot, log); impact in business terms; CVSS vector with the arithmetic; remediation with a concrete change; references."
+    },
+    {
+     "n": "5",
+     "h": "Positive observations",
+     "job": "What was done well.",
+     "words": 200,
+     "fill": "Controls that worked, so the report is not only a list of failures."
+    },
+    {
+     "n": "6",
+     "h": "Remediation plan",
+     "job": "Sequenced by risk and effort.",
+     "words": 400,
+     "fill": "Immediate, 30-day, 90-day. Each item with an owner and a verification method."
+    },
+    {
+     "n": "7",
+     "h": "Retest",
+     "job": "How the fixes will be verified.",
+     "words": 200,
+     "fill": "Scope, date, criteria for closure."
+    }
+   ],
+   "back": [
+    "Appendix: raw output, tool versions, evidence index",
+    "Glossary",
+    "Assessment team and contact"
+   ],
+   "furniture": [
+    "Classification in the running head and the footer",
+    "Finding ID in the running head",
+    "Folio bottom right"
+   ],
+   "evidence": "Every finding has reproducible evidence; every CVSS score shows its vector; no finding without a remediation; no severity without a stated basis.",
+   "gates": [
+    "Every finding has evidence and a CVSS vector",
+    "Severities consistent with the vectors",
+    "Remediation actionable and owned",
+    "Scope and exclusions explicit",
+    "Classification marked on every page"
+   ],
+   "sources": [
+    "https://csrc.nist.gov/pubs/sp/800/115/final",
+    "https://www.first.org/cvss/"
+   ]
+  },
+  {
+   "id": "tech-datasheet",
+   "title": "Product datasheet or specification",
+   "field": "Technical",
+   "use": "Let an engineer decide, from one or two pages, whether the part fits.",
+   "reader": "Design engineers and procurement, comparing options.",
+   "pages": "2-4",
+   "words": 900,
+   "style": "Datasheet",
+   "theme": "paper",
+   "page": "A4 portrait, 2 columns",
+   "front": [
+    "Model name and number, revision, date",
+    "One-line description",
+    "Key figures strip: 3 to 5 headline numbers"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Overview",
+     "job": "What it is and what it is for.",
+     "words": 120,
+     "fill": "Three sentences, no marketing adjectives."
+    },
+    {
+     "n": "2",
+     "h": "Key specifications",
+     "job": "The table the reader came for.",
+     "words": 250,
+     "fill": "Parameter, value, tolerance, unit, conditions, test method. Aligned decimals, units in the header."
+    },
+    {
+     "n": "3",
+     "h": "Dimensions",
+     "job": "A drawing with dimensions.",
+     "words": 60,
+     "fill": "Orthographic views, dimensions with tolerances, units stated once."
+    },
+    {
+     "n": "4",
+     "h": "Interfaces and connectivity",
+     "job": "How it connects.",
+     "words": 150,
+     "fill": "Connectors, pinout, protocols, voltage levels, cable types."
+    },
+    {
+     "n": "5",
+     "h": "Environmental and compliance",
+     "job": "Limits and certifications.",
+     "words": 150,
+     "fill": "Operating and storage temperature, humidity, ingress protection, EMC, safety marks, RoHS and REACH status."
+    },
+    {
+     "n": "6",
+     "h": "Ordering information",
+     "job": "How to buy the right variant.",
+     "words": 100,
+     "fill": "Part number table with options and accessories."
+    },
+    {
+     "n": "7",
+     "h": "Revision history",
+     "job": "What changed and when.",
+     "words": 80,
+     "fill": "Revision, date, change, author."
+    }
+   ],
+   "back": [
+    "Footnotes defining test conditions",
+    "Links to full manual and certificates"
+   ],
+   "furniture": [
+    "Model and revision in the running head on every page",
+    "Folio bottom right",
+    "Specification table spans the full width"
+   ],
+   "evidence": "Every figure with a tolerance and a condition; every compliance claim with a certificate reference; no number without units.",
+   "gates": [
+    "Every specification has units and conditions",
+    "Dimension drawing to scale with tolerances",
+    "Ordering table matches the variants",
+    "Revision history present",
+    "No marketing claims in the specification table"
+   ],
+   "sources": [
+    "https://www.iso.org/standard/75839.html",
+    "https://developers.google.com/style"
+   ]
+  },
+  {
+   "id": "tech-architecture-overview",
+   "title": "Architecture overview (C4)",
+   "field": "Technical",
+   "use": "Give a new engineer, or a reviewer, the map of the system at the right level of zoom.",
+   "reader": "Engineers joining the team, architects, and reviewers assessing risk.",
+   "pages": "10-25",
+   "words": 4500,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, system name, version, date",
+    "Audience and what this document assumes",
+    "A one-paragraph system summary"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Context",
+     "job": "The system and who uses it, at level 1.",
+     "words": 400,
+     "fill": "Actors, external systems, the boundary. One diagram, no internal detail."
+    },
+    {
+     "n": "2",
+     "h": "Containers",
+     "job": "The deployable units, at level 2.",
+     "words": 900,
+     "fill": "Applications, services, data stores, queues. Responsibilities, technology, interfaces, and why the boundaries sit where they do."
+    },
+    {
+     "n": "3",
+     "h": "Components",
+     "job": "Inside the containers that matter, at level 3.",
+     "words": 900,
+     "fill": "Only for containers with non-obvious internals. Components, responsibilities, dependencies."
+    },
+    {
+     "n": "4",
+     "h": "Data",
+     "job": "What is stored, where, and for how long.",
+     "words": 500,
+     "fill": "Entities, ownership, retention, backup and restore, personal data and its lawful basis."
+    },
+    {
+     "n": "5",
+     "h": "Runtime and deployment",
+     "job": "How it runs.",
+     "words": 600,
+     "fill": "Environments, topology, scaling, failure domains, deployment pipeline, rollback."
+    },
+    {
+     "n": "6",
+     "h": "Cross-cutting concerns",
+     "job": "The things that break silently.",
+     "words": 700,
+     "fill": "Authentication and authorisation, observability, rate limiting, configuration, secrets, cost model."
+    },
+    {
+     "n": "7",
+     "h": "Decisions and risks",
+     "job": "Links to the reasoning.",
+     "words": 400,
+     "fill": "Table of ADRs, and a risk register with mitigations."
+    }
+   ],
+   "back": [
+    "Appendix: full diagrams at A3 if needed",
+    "Glossary",
+    "Service catalogue with owners"
+   ],
+   "furniture": [
+    "Diagram numbering (Figure 1: System context)",
+    "Folio bottom right",
+    "Each C4 level starts a new page"
+   ],
+   "evidence": "Every diagram states its level and notation; every interface names its protocol; every claim about scale has a number and a source.",
+   "gates": [
+    "One diagram per C4 level, labelled",
+    "Every container has an owner",
+    "Data retention stated",
+    "Risks have mitigations",
+    "Diagrams legible at 100 percent, not only when zoomed"
+   ],
+   "sources": [
+    "https://c4model.com/",
+    "https://adr.github.io/"
+   ]
+  },
+  {
+   "id": "biz-strategy-memo",
+   "title": "Strategy memo",
+   "field": "Business",
+   "use": "Get a decision from a senior reader in five minutes.",
+   "reader": "An executive or board who will decide, not read.",
+   "pages": "3-6",
+   "words": 1500,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "To, from, date, subject",
+    "The recommendation in bold in the first three lines"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Recommendation",
+     "job": "The answer, before the argument.",
+     "words": 120,
+     "fill": "What to do, how much it costs, what it returns, and by when. One paragraph."
+    },
+    {
+     "n": "2",
+     "h": "Why now",
+     "job": "The forcing function.",
+     "words": 200,
+     "fill": "The change in the market, the deadline, or the cost of waiting."
+    },
+    {
+     "n": "3",
+     "h": "Options",
+     "job": "Three real options against shared criteria.",
+     "words": 600,
+     "fill": "A table: option, cost, time to value, risk, reversibility. Include doing nothing."
+    },
+    {
+     "n": "4",
+     "h": "Analysis",
+     "job": "The evidence behind the recommendation.",
+     "words": 400,
+     "fill": "The two or three numbers that decide it, with sources and assumptions stated."
+    },
+    {
+     "n": "5",
+     "h": "Risks and mitigations",
+     "job": "What could make this wrong.",
+     "words": 200,
+     "fill": "Each risk with likelihood, impact and the mitigation."
+    },
+    {
+     "n": "6",
+     "h": "Decision and next steps",
+     "job": "What you need from the reader.",
+     "words": 150,
+     "fill": "The decision requested, the date needed, and the first three actions with owners."
+    }
+   ],
+   "back": [
+    "Appendix: model, sources, sensitivity table"
+   ],
+   "furniture": [
+    "'Decision required' flag at the top right of page 1",
+    "Folio bottom right",
+    "One page maximum for the recommendation"
+   ],
+   "evidence": "Every number sourced and dated; assumptions listed explicitly; ranges rather than single-point forecasts.",
+   "gates": [
+    "Recommendation in the first three lines",
+    "Options include doing nothing",
+    "Every number has a source and a date",
+    "Decision requested is unambiguous",
+    "Fits in 6 pages"
+   ],
+   "sources": [
+    "https://www.barbaraminto.com/concept",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "biz-business-plan",
+   "title": "Business plan",
+   "field": "Business",
+   "use": "Show that the business can work and that the money asked for is enough and well used.",
+   "reader": "Investors, lenders, or an internal approval committee.",
+   "pages": "15-30",
+   "words": 7000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Cover with the company name, date, confidentiality line",
+    "One-page executive summary with the ask",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Executive summary",
+     "job": "The whole plan on one page.",
+     "words": 400,
+     "fill": "Problem, solution, market, traction, team, ask, use of funds, the return."
+    },
+    {
+     "n": "2",
+     "h": "Problem and solution",
+     "job": "Why the customer hurts and why this fixes it.",
+     "words": 700,
+     "fill": "The job to be done, current alternatives and their failure, the product in one diagram."
+    },
+    {
+     "n": "3",
+     "h": "Market",
+     "job": "Size, segments, and how you reached the number.",
+     "words": 800,
+     "fill": "TAM, SAM, SOM with the arithmetic shown and every assumption named; segment definitions; growth rates with sources and years."
+    },
+    {
+     "n": "4",
+     "h": "Competition and positioning",
+     "job": "Who else solves this and why you win.",
+     "words": 600,
+     "fill": "A matrix on the criteria customers actually use; positioning statement; moat and how long it lasts."
+    },
+    {
+     "n": "5",
+     "h": "Go-to-market",
+     "job": "How customers arrive and what they cost.",
+     "words": 700,
+     "fill": "Channels, pricing, sales cycle, CAC, conversion assumptions, first 12 months plan."
+    },
+    {
+     "n": "6",
+     "h": "Operations",
+     "job": "How the product is delivered.",
+     "words": 600,
+     "fill": "Supply chain or infrastructure, key suppliers, capacity, quality, regulatory."
+    },
+    {
+     "n": "7",
+     "h": "Team",
+     "job": "Why these people.",
+     "words": 400,
+     "fill": "Founders, key hires, gaps and the plan to fill them, advisors with their actual role."
+    },
+    {
+     "n": "8",
+     "h": "Financial plan",
+     "job": "Three years, monthly for year one.",
+     "words": 800,
+     "fill": "Revenue build, unit economics, P&L, cash flow, headcount, break-even, sensitivity on the two assumptions that matter."
+    },
+    {
+     "n": "9",
+     "h": "Funding ask and use of funds",
+     "job": "Exactly what the money buys.",
+     "words": 400,
+     "fill": "Amount, instrument, valuation basis, allocation by category, milestones the money reaches."
+    },
+    {
+     "n": "10",
+     "h": "Risks",
+     "job": "What kills this, and what you are doing.",
+     "words": 400,
+     "fill": "Market, execution, regulatory, key-person; each with a mitigation and an early warning indicator."
+    }
+   ],
+   "back": [
+    "Appendix: financial model, cohort data, letters of intent, cap table"
+   ],
+   "furniture": [
+    "Company name and 'Confidential' in the running head",
+    "Folio bottom right",
+    "Financial tables in landscape if wide"
+   ],
+   "evidence": "Every market figure sourced with year and definition; every forecast labelled as a forecast; unit economics with the formula shown.",
+   "gates": [
+    "TAM arithmetic shown, not asserted",
+    "Every assumption listed",
+    "Financial statements tie to the model",
+    "Use of funds matches the milestones",
+    "Risks include the one that kills the business"
+   ],
+   "sources": [
+    "https://www.barbaraminto.com/concept",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "biz-annual-report",
+   "title": "Annual report",
+   "field": "Business",
+   "use": "Account for the year to owners and regulators, in a document they can navigate.",
+   "reader": "Shareholders, analysts, regulators, employees.",
+   "pages": "40-120",
+   "words": 20000,
+   "style": "Annual report",
+   "theme": "report",
+   "page": "A4 portrait, bleed, spreads",
+   "front": [
+    "Cover",
+    "Key figures for the year (3 to 5)",
+    "Chair's letter",
+    "CEO review",
+    "Contents with page numbers and section tabs"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Strategic report",
+     "job": "What the business is and how it performed.",
+     "words": 3000,
+     "fill": "Business model, markets, strategy, KPIs with prior-year comparatives, principal risks."
+    },
+    {
+     "n": "2",
+     "h": "Performance review",
+     "job": "The year in numbers and explanation.",
+     "words": 3000,
+     "fill": "Revenue, margin, cash, capex, segment performance; variance against prior year and guidance, with causes."
+    },
+    {
+     "n": "3",
+     "h": "Governance",
+     "job": "How decisions are made and controlled.",
+     "words": 2500,
+     "fill": "Board composition, committees, remuneration policy, audit, internal control, related-party transactions."
+    },
+    {
+     "n": "4",
+     "h": "Financial statements",
+     "job": "The audited accounts.",
+     "words": 0,
+     "fill": "Primary statements, notes in the required order, auditor's report. Never reformat statutory statements beyond the allowed presentation."
+    },
+    {
+     "n": "5",
+     "h": "Sustainability and stakeholders",
+     "job": "Impact, measured against a recognised framework.",
+     "words": 2500,
+     "fill": "Material topics, targets, performance data with methodology and assurance, stakeholder engagement."
+    },
+    {
+     "n": "6",
+     "h": "Shareholder information",
+     "job": "The practical end matter.",
+     "words": 600,
+     "fill": "Share price history, registrar, dividend record, calendar, contacts."
+    }
+   ],
+   "back": [
+    "Five-year summary",
+    "Glossary of measures",
+    "Assurance statements",
+    "Cross-reference table to the reporting framework"
+   ],
+   "furniture": [
+    "Section tabs in the outer margin",
+    "Folio with section name",
+    "Running head with the company name",
+    "Data pages on a consistent grid"
+   ],
+   "evidence": "Every KPI defined, with the formula and the prior-year restatement if the definition changed; every non-financial claim backed by data with a methodology note.",
+   "gates": [
+    "Every KPI has a definition and a comparative",
+    "Financial statements tie to the notes",
+    "Framework cross-reference complete",
+    "Contents page numbers correct",
+    "Charts use the band palette and are labelled"
+   ],
+   "sources": [
+    "https://www.sec.gov/files/form10-k.pdf",
+    "https://www.globalreporting.org/standards/",
+    "https://www.ifrs.org/"
+   ]
+  },
+  {
+   "id": "biz-investor-memo",
+   "title": "Investor memo",
+   "field": "Business",
+   "use": "Give an investor the thesis, the evidence and the risk in one sitting.",
+   "reader": "A partner or analyst who sees a hundred of these a month.",
+   "pages": "6-12",
+   "words": 3000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Company, round, date, amount sought",
+    "One-line thesis",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Thesis",
+     "job": "Why this, why now, why you.",
+     "words": 300,
+     "fill": "Three sentences a partner could repeat."
+    },
+    {
+     "n": "2",
+     "h": "Problem",
+     "job": "The pain, sized.",
+     "words": 400,
+     "fill": "Who hurts, how much it costs them, what they do today."
+    },
+    {
+     "n": "3",
+     "h": "Product",
+     "job": "What it does, shown.",
+     "words": 600,
+     "fill": "Two or three screenshots with captions that state the value, not the feature."
+    },
+    {
+     "n": "4",
+     "h": "Market",
+     "job": "The number, with its arithmetic.",
+     "words": 500,
+     "fill": "Bottom-up sizing preferred; top-down only with the source and the year."
+    },
+    {
+     "n": "5",
+     "h": "Traction",
+     "job": "Evidence the market wants it.",
+     "words": 600,
+     "fill": "Cohort retention, revenue by month, logo count, payback, NRR. Charts, not adjectives."
+    },
+    {
+     "n": "6",
+     "h": "Unit economics",
+     "job": "Whether growth creates or destroys value.",
+     "words": 500,
+     "fill": "CAC, LTV with the formula, gross margin, payback months, contribution margin by segment."
+    },
+    {
+     "n": "7",
+     "h": "Competition",
+     "job": "Why you win and for how long.",
+     "words": 400,
+     "fill": "Matrix on customer criteria; the moat and its half-life."
+    },
+    {
+     "n": "8",
+     "h": "Team",
+     "job": "Why this team can do it.",
+     "words": 300,
+     "fill": "Relevant prior outcomes, not logos."
+    },
+    {
+     "n": "9",
+     "h": "Ask and use of funds",
+     "job": "What the money buys and what it proves.",
+     "words": 300,
+     "fill": "Amount, milestones, runway, the next round's evidence."
+    },
+    {
+     "n": "10",
+     "h": "Risks",
+     "job": "The honest list.",
+     "words": 300,
+     "fill": "Three risks with mitigations; the one that kills the company named first."
+    }
+   ],
+   "back": [
+    "Appendix: cohort tables, financial model summary, references"
+   ],
+   "furniture": [
+    "Confidential in the running head",
+    "Folio bottom right",
+    "Charts at half width, caption below"
+   ],
+   "evidence": "Every traction number from the company's own system with the date; every market number sourced; no projection without the assumption behind it.",
+   "gates": [
+    "Every chart has a source and a date",
+    "Cohort data shown, not just totals",
+    "Unit economics formula shown",
+    "Risks include the fatal one",
+    "12 pages maximum"
+   ],
+   "sources": [
+    "https://www.barbaraminto.com/concept",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "biz-market-research",
+   "title": "Market research report",
+   "field": "Business",
+   "use": "Answer a commercial question with evidence someone else can check.",
+   "reader": "Product, marketing and leadership, who will act on the findings.",
+   "pages": "15-30",
+   "words": 6000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, date, client or owner",
+    "Research questions (numbered)",
+    "Method summary in five lines",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Objectives",
+     "job": "The questions, precisely.",
+     "words": 300,
+     "fill": "What decision the research informs, and what would count as an answer."
+    },
+    {
+     "n": "2",
+     "h": "Method",
+     "job": "How the evidence was gathered.",
+     "words": 800,
+     "fill": "Design (qualitative, quantitative, mixed), sample and recruitment, instruments, fieldwork dates, analysis approach, limitations."
+    },
+    {
+     "n": "3",
+     "h": "Sample",
+     "job": "Who was studied and how representative they are.",
+     "words": 400,
+     "fill": "A table of segments, n, and the quotas; the population compared."
+    },
+    {
+     "n": "4",
+     "h": "Findings",
+     "job": "Four to seven findings, each an assertion with evidence.",
+     "words": 2500,
+     "fill": "One finding per section: the claim, the data (chart or table), verbatim quotes with respondent IDs, and the confidence."
+    },
+    {
+     "n": "5",
+     "h": "Sizing",
+     "job": "The commercial number, with its arithmetic.",
+     "words": 800,
+     "fill": "TAM, SAM, SOM or demand estimate; every assumption listed; a sensitivity range."
+    },
+    {
+     "n": "6",
+     "h": "Implications",
+     "job": "What to do about it.",
+     "words": 600,
+     "fill": "Three to five recommendations, each tied to a finding, with the cost and the expected effect."
+    },
+    {
+     "n": "7",
+     "h": "Limitations",
+     "job": "What this research cannot tell you.",
+     "words": 300,
+     "fill": "Sampling, self-report, timing, coverage gaps."
+    }
+   ],
+   "back": [
+    "Appendix: questionnaire, discussion guide, full data tables, coding frame"
+   ],
+   "furniture": [
+    "Section and finding number in the running head",
+    "Folio bottom right",
+    "Quote blocks in a tinted panel with the respondent ID"
+   ],
+   "evidence": "Every finding cites its data; every quote has an ID; every market number has a source, a year and a definition; qualitative and quantitative evidence never merged into one claim.",
+   "gates": [
+    "Each research question answered explicitly",
+    "Every finding has evidence and a confidence",
+    "Sample table matches n in the text",
+    "Recommendations trace to findings",
+    "Limitations honest and specific"
+   ],
+   "sources": [
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf",
+    "https://www.barbaraminto.com/concept"
+   ]
+  },
+  {
+   "id": "biz-competitive-teardown",
+   "title": "Competitive teardown",
+   "field": "Business",
+   "use": "Compare a set of products on the criteria customers use, and say where the opening is.",
+   "reader": "Product and leadership deciding what to build or how to position.",
+   "pages": "10-20",
+   "words": 4000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, date, scope: which competitors and why",
+    "Method: what was tested, on what date, by whom",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Scope and method",
+     "job": "How the comparison was done, so it can be repeated.",
+     "words": 400,
+     "fill": "Products, versions, plans, dates, test scenarios, evaluation rubric with weights."
+    },
+    {
+     "n": "2",
+     "h": "Criteria matrix",
+     "job": "Everything at a glance.",
+     "words": 300,
+     "fill": "One row per competitor, one column per criterion, scores with the evidence reference. Colour bands with numeric labels."
+    },
+    {
+     "n": "3",
+     "h": "Competitor cards",
+     "job": "One page each, same structure.",
+     "words": 1800,
+     "fill": "Positioning, target user, pricing, core flow with screenshots, strengths, weaknesses, what they will do next."
+    },
+    {
+     "n": "4",
+     "h": "Positioning map",
+     "job": "Where the space is empty.",
+     "words": 300,
+     "fill": "Two axes that matter to buyers, every competitor plotted, and the gap named."
+    },
+    {
+     "n": "5",
+     "h": "Implications",
+     "job": "What to build, copy or avoid.",
+     "words": 600,
+     "fill": "Table stakes, differentiators, anti-patterns, and the three moves worth making."
+    }
+   ],
+   "back": [
+    "Appendix: screenshots with capture dates, pricing tables, source URLs"
+   ],
+   "furniture": [
+    "Competitor name in the running head per card",
+    "Folio bottom right",
+    "Screenshots at a consistent scale"
+   ],
+   "evidence": "Every claim about a competitor dated and sourced; pricing as captured on a stated date with the plan named; no inference presented as fact.",
+   "gates": [
+    "Every competitor scored on the same rubric",
+    "Capture dates on all evidence",
+    "Pricing includes plan and date",
+    "Positioning map axes defined",
+    "Recommendations trace to evidence"
+   ],
+   "sources": [
+    "https://www.barbaraminto.com/concept",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "biz-financial-analysis",
+   "title": "Financial analysis memo",
+   "field": "Business",
+   "use": "Turn a set of accounts or a model into a recommendation with the arithmetic visible.",
+   "reader": "A finance lead, an investment committee, or a founder.",
+   "pages": "8-15",
+   "words": 3500,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, company, period, currency and units",
+    "One-line conclusion",
+    "Basis of preparation: audited, management, or model"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Summary",
+     "job": "The conclusion and the three numbers behind it.",
+     "words": 250,
+     "fill": "Verdict, the metric that drives it, the main risk."
+    },
+    {
+     "n": "2",
+     "h": "Assumptions",
+     "job": "Everything the analysis rests on.",
+     "words": 600,
+     "fill": "A table of assumptions with the source for each and a range. Growth, margin, discount rate, tax, FX."
+    },
+    {
+     "n": "3",
+     "h": "Historical performance",
+     "job": "What the numbers did.",
+     "words": 900,
+     "fill": "Revenue build, margins, working capital, cash conversion, leverage. Charts with the prior three years."
+    },
+    {
+     "n": "4",
+     "h": "Unit economics",
+     "job": "Whether each sale creates value.",
+     "words": 600,
+     "fill": "Contribution margin, CAC, LTV, payback, with the formula and the period."
+    },
+    {
+     "n": "5",
+     "h": "Forecast and scenarios",
+     "job": "Base, upside, downside.",
+     "words": 900,
+     "fill": "Three scenarios with the driver that differs, not just different totals. Show the model's sensitivity to the two variables that matter."
+    },
+    {
+     "n": "6",
+     "h": "Valuation or viability",
+     "job": "The number the reader needs.",
+     "words": 700,
+     "fill": "Method stated (DCF, comparables, or covenant headroom), the inputs, and the range. Comparables with their multiples and dates."
+    },
+    {
+     "n": "7",
+     "h": "Recommendation",
+     "job": "What to do.",
+     "words": 300,
+     "fill": "The decision, the conditions, and the trigger that would change it."
+    }
+   ],
+   "back": [
+    "Appendix: full model, source documents, definitions of every ratio"
+   ],
+   "furniture": [
+    "Currency and units in the running head",
+    "Folio bottom right",
+    "Tables right-aligned, negatives in brackets, units in the header"
+   ],
+   "evidence": "Every figure traceable to a source document or a named assumption; every ratio defined; forecast clearly separated from actual; no single-point projection without a range.",
+   "gates": [
+    "Assumptions table complete with sources",
+    "Historical figures tie to the accounts",
+    "Scenarios differ by drivers, not just outcomes",
+    "Every ratio defined",
+    "Recommendation has a stated trigger to reverse it"
+   ],
+   "sources": [
+    "https://www.ifrs.org/",
+    "https://www.sec.gov/files/form10-k.pdf"
+   ]
+  },
+  {
+   "id": "policy-brief",
+   "title": "Policy brief",
+   "field": "Policy and civic",
+   "use": "Give a decision-maker the problem, the options and the recommendation in two to four pages.",
+   "reader": "A minister, adviser or committee member with ten minutes.",
+   "pages": "2-4",
+   "words": 1500,
+   "style": "Policy brief",
+   "theme": "brief",
+   "page": "A4 portrait, 2 columns",
+   "front": [
+    "Title stating the recommendation, not the topic",
+    "Date, author, series",
+    "One-sentence bottom line in a box"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "The problem",
+     "job": "Why this needs a decision now.",
+     "words": 250,
+     "fill": "The issue, who it affects, the scale, and the cost of inaction."
+    },
+    {
+     "n": "2",
+     "h": "What the evidence says",
+     "job": "The three or four findings that decide it.",
+     "words": 500,
+     "fill": "Each finding as a bold assertion, then the evidence with sources and years. A key-figures strip or one chart."
+    },
+    {
+     "n": "3",
+     "h": "Options",
+     "job": "Real choices, including doing nothing.",
+     "words": 400,
+     "fill": "Two to four options, each with cost, effect, feasibility, distributional impact and who supports or opposes it."
+    },
+    {
+     "n": "4",
+     "h": "Recommendation",
+     "job": "What to do, and how.",
+     "words": 300,
+     "fill": "The option, the mechanism, the implementing body, the timeline, the cost, and the first three steps."
+    },
+    {
+     "n": "5",
+     "h": "Risks and how to manage them",
+     "job": "What could go wrong.",
+     "words": 200,
+     "fill": "Three risks with mitigation and an early warning indicator."
+    }
+   ],
+   "back": [
+    "Notes and sources",
+    "About the authors",
+    "Contact"
+   ],
+   "furniture": [
+    "No folio on page 1",
+    "Rule under the masthead",
+    "Recommendation box in the tint, labelled"
+   ],
+   "evidence": "Every number with a year and a source; official statistics separated from estimates; disagreements between sources shown rather than averaged.",
+   "gates": [
+    "Recommendation appears on page 1",
+    "Every figure has a year and a source",
+    "Options include doing nothing",
+    "Costs stated",
+    "Fits within 4 pages"
+   ],
+   "sources": [
+    "https://www.reading.ac.uk/research-innovation-hub/-/media/project/functions/research-support/documents/best-practice---writing-a-policy-brief_july-2025_final.pdf",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "policy-white-paper",
+   "title": "Policy white paper",
+   "field": "Policy and civic",
+   "use": "Set out a position and the evidence for it, in a form that survives scrutiny.",
+   "reader": "Stakeholders, civil servants, journalists, and opponents looking for the weak joint.",
+   "pages": "15-30",
+   "words": 7000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title and subtitle",
+    "Executive summary (one page)",
+    "About this paper: who wrote it, for whom, and the consultation status",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "The issue",
+     "job": "Define the problem precisely.",
+     "words": 900,
+     "fill": "Scale, affected groups, current policy, and why the current approach falls short."
+    },
+    {
+     "n": "2",
+     "h": "Evidence",
+     "job": "What is known, and how well.",
+     "words": 2000,
+     "fill": "Official statistics first, then research, then stakeholder evidence. Separate official data, estimates and anecdote explicitly."
+    },
+    {
+     "n": "3",
+     "h": "International comparison",
+     "job": "What others did and what happened.",
+     "words": 900,
+     "fill": "Three or four comparable jurisdictions, the policy, the outcome, and the limits of the comparison."
+    },
+    {
+     "n": "4",
+     "h": "Options and appraisal",
+     "job": "The choices, appraised consistently.",
+     "words": 1500,
+     "fill": "Options with costs, benefits, distributional effects, feasibility and delivery risk. A scoring table."
+    },
+    {
+     "n": "5",
+     "h": "Proposed approach",
+     "job": "The recommendation in operational detail.",
+     "words": 1200,
+     "fill": "Mechanism, eligibility, delivery body, timeline, cost, funding, legislation if needed."
+    },
+    {
+     "n": "6",
+     "h": "Implementation and evaluation",
+     "job": "How it will be run and judged.",
+     "words": 600,
+     "fill": "Milestones, governance, metrics, evaluation design, review point."
+    },
+    {
+     "n": "7",
+     "h": "Risks",
+     "job": "What could fail, and what you would see first.",
+     "words": 400,
+     "fill": "Risk, likelihood, impact, mitigation, indicator."
+    }
+   ],
+   "back": [
+    "Consultation questions",
+    "References",
+    "Annexes: data tables, methodology"
+   ],
+   "furniture": [
+    "Section numbers in the running head",
+    "Folio bottom right",
+    "Evidence tables with source, year and definition"
+   ],
+   "evidence": "Official statistics cited with the collection and year; estimates labelled; every comparison states its limits; no claim from a single anecdote.",
+   "gates": [
+    "Executive summary stands alone",
+    "Every statistic has a source and a year",
+    "Options appraised on the same criteria",
+    "Costs and funding stated",
+    "Evaluation plan present"
+   ],
+   "sources": [
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf",
+    "https://www.gov.uk/guidance/style-guide"
+   ]
+  },
+  {
+   "id": "policy-impact-report",
+   "title": "Impact report (GRI-aligned)",
+   "field": "Policy and civic",
+   "use": "Report what the organisation did, what changed, and how it knows.",
+   "reader": "Funders, regulators, beneficiaries, and staff.",
+   "pages": "20-50",
+   "words": 9000,
+   "style": "Annual report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Cover",
+    "About this report: period, boundary, framework, assurance",
+    "A message from leadership",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Organisation and strategy",
+     "job": "Who you are and what you are trying to change.",
+     "words": 1200,
+     "fill": "Mission, activities, governance, theory of change as a diagram."
+    },
+    {
+     "n": "2",
+     "h": "Material topics",
+     "job": "What matters most, and how you decided.",
+     "words": 1000,
+     "fill": "The materiality process, stakeholders consulted, the topics selected and why."
+    },
+    {
+     "n": "3",
+     "h": "Performance by topic",
+     "job": "One section per material topic.",
+     "words": 4000,
+     "fill": "Target, performance against target, data table with prior years, methodology, what did not work."
+    },
+    {
+     "n": "4",
+     "h": "Governance and ethics",
+     "job": "How decisions are made and controlled.",
+     "words": 1000,
+     "fill": "Board, committees, policies, complaints, anti-corruption, data protection."
+    },
+    {
+     "n": "5",
+     "h": "Stakeholder engagement",
+     "job": "Who was consulted and what they said.",
+     "words": 800,
+     "fill": "Groups, methods, frequency, what changed as a result."
+    },
+    {
+     "n": "6",
+     "h": "Assurance and data notes",
+     "job": "How far the numbers can be trusted.",
+     "words": 600,
+     "fill": "Assurance scope and provider, data limitations, restatements, GRI content index."
+    }
+   ],
+   "back": [
+    "GRI content index with page references",
+    "Data tables",
+    "Glossary",
+    "Methodology notes"
+   ],
+   "furniture": [
+    "Topic in the running head",
+    "Folio bottom right",
+    "Data tables on the tint, one topic per spread"
+   ],
+   "evidence": "Every indicator with a definition, a unit, a boundary and a prior-year figure; restatements explained; qualitative claims tied to data.",
+   "gates": [
+    "GRI content index complete with page numbers",
+    "Every indicator defined and bounded",
+    "Prior-year comparatives present",
+    "Restatements explained",
+    "Assurance statement present or its absence stated"
+   ],
+   "sources": [
+    "https://www.globalreporting.org/standards/",
+    "https://www.ifrs.org/"
+   ]
+  },
+  {
+   "id": "policy-consultation-response",
+   "title": "Consultation response",
+   "field": "Policy and civic",
+   "use": "Answer a government or regulator consultation in the form they will actually process.",
+   "reader": "Civil servants compiling responses, and the minister who reads the summary.",
+   "pages": "4-12",
+   "words": 3000,
+   "style": "Policy brief",
+   "theme": "brief",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Respondent name, type (organisation or individual), date",
+    "Whether the response may be published",
+    "Summary of position in five bullets"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "About the respondent",
+     "job": "Who is answering and why they are qualified to.",
+     "words": 200,
+     "fill": "Organisation, remit, members, relevant experience."
+    },
+    {
+     "n": "2",
+     "h": "Summary position",
+     "job": "The answer up front.",
+     "words": 300,
+     "fill": "Support, support with changes, or oppose, and the three reasons."
+    },
+    {
+     "n": "3",
+     "h": "Response by question",
+     "job": "The consultation's own numbering, verbatim questions.",
+     "words": 2000,
+     "fill": "Quote each question exactly as asked, then the answer, then the evidence. Never merge two questions into one answer."
+    },
+    {
+     "n": "4",
+     "h": "Alternative proposal",
+     "job": "What you would do instead, if opposing.",
+     "words": 400,
+     "fill": "The mechanism, the cost, the evidence it would work."
+    },
+    {
+     "n": "5",
+     "h": "Next steps",
+     "job": "What you will do and what you ask for.",
+     "words": 200,
+     "fill": "Meetings offered, data supplied, review point."
+    }
+   ],
+   "back": [
+    "Appendix: evidence, case studies, data tables",
+    "Contact details"
+   ],
+   "furniture": [
+    "Question number in the running head",
+    "Folio bottom right",
+    "Quoted questions in a tinted panel"
+   ],
+   "evidence": "Every answer addresses the question asked; evidence cited with source and year; no claim without support; the respondent's interest disclosed.",
+   "gates": [
+    "Every consultation question answered in order",
+    "Questions quoted verbatim",
+    "Position stated in the summary",
+    "Evidence cited",
+    "Publication preference stated"
+   ],
+   "sources": [
+    "https://www.gov.uk/guidance/style-guide",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "health-clinical-guideline-summary",
+   "title": "Clinical guideline summary",
+   "field": "Health and care",
+   "use": "Turn a long guideline into the recommendations a clinician can act on today.",
+   "reader": "Clinicians in the specialty, and commissioners deciding whether to adopt it.",
+   "pages": "6-12",
+   "words": 3000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, guideline source and version, date of this summary",
+    "Scope: population, setting, exclusions",
+    "How to use this summary and where it differs from the full guideline"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Scope and population",
+     "job": "Who the recommendations apply to.",
+     "words": 300,
+     "fill": "Population, age range, setting, and the groups deliberately excluded."
+    },
+    {
+     "n": "2",
+     "h": "Recommendations",
+     "job": "Each recommendation, with its strength and evidence quality.",
+     "words": 1200,
+     "fill": "One table or block per recommendation: the action, the strength (strong or conditional), the certainty of evidence, and the practical note. Never paraphrase a recommendation into something stronger than it is."
+    },
+    {
+     "n": "3",
+     "h": "Evidence base",
+     "job": "What the recommendations rest on.",
+     "words": 600,
+     "fill": "Key trials or reviews, their size, and their limits. A summary-of-findings table."
+    },
+    {
+     "n": "4",
+     "h": "Implementation",
+     "job": "What it takes to follow this.",
+     "words": 500,
+     "fill": "Resources, training, pathway changes, and the audit measures that show adherence."
+    },
+    {
+     "n": "5",
+     "h": "Where this differs from current practice",
+     "job": "The changes a clinician must notice.",
+     "words": 400,
+     "fill": "A table: previous practice, new recommendation, reason, evidence strength."
+    }
+   ],
+   "back": [
+    "Full reference list",
+    "Method note: how the guideline was developed and graded",
+    "Date of next review"
+   ],
+   "furniture": [
+    "Guideline ID and version in the running head",
+    "Folio bottom right",
+    "Strength and certainty as a two-column badge, with words not colour alone"
+   ],
+   "evidence": "Every recommendation carries a strength and a certainty grade; every grade traceable to the source guideline; no recommendation without a citation.",
+   "gates": [
+    "Every recommendation has strength and certainty",
+    "Grades match the source guideline",
+    "Population and exclusions explicit",
+    "Audit measures stated",
+    "Review date present"
+   ],
+   "sources": [
+    "https://www.nice.org.uk/guidance",
+    "https://www.gradeworkinggroup.org/"
+   ]
+  },
+  {
+   "id": "health-patient-information-leaflet",
+   "title": "Patient information leaflet",
+   "field": "Health and care",
+   "use": "Tell a patient what will happen, what to do, and when to worry, in language they can read at a hard moment.",
+   "reader": "Patients and carers, often anxious, sometimes with low health literacy.",
+   "pages": "2-6",
+   "words": 900,
+   "style": "Policy brief",
+   "theme": "brief",
+   "page": "A4 portrait, 1 column, large type",
+   "front": [
+    "Title in plain words",
+    "Who the leaflet is for",
+    "A one-line summary of what to do"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "What this is and why you need it",
+     "job": "Plain explanation, no jargon.",
+     "words": 120,
+     "fill": "What the test, treatment or condition is, in one short paragraph."
+    },
+    {
+     "n": "2",
+     "h": "What happens",
+     "job": "The sequence, in order.",
+     "words": 250,
+     "fill": "Numbered steps, each one action. Say how long it takes and what it feels like."
+    },
+    {
+     "n": "3",
+     "h": "What you need to do",
+     "job": "Instructions the patient controls.",
+     "words": 200,
+     "fill": "Before, during, after. Checkboxes for anything that must be remembered."
+    },
+    {
+     "n": "4",
+     "h": "Risks and benefits",
+     "job": "Honest numbers, in natural frequencies.",
+     "words": 200,
+     "fill": "'About 1 in 100 people' rather than percentages. Compare with the risk of not doing it."
+    },
+    {
+     "n": "5",
+     "h": "When to get help",
+     "job": "The red flags, unmissable.",
+     "words": 150,
+     "fill": "A bordered stop callout with the exact symptoms and who to call, including out of hours."
+    },
+    {
+     "n": "6",
+     "h": "Questions and contacts",
+     "job": "Where to ask.",
+     "words": 100,
+     "fill": "Clinic contact, out-of-hours number, reliable website, and a space for notes."
+    }
+   ],
+   "back": [
+    "Glossary of the few terms used",
+    "Version and review date",
+    "Accessibility statement: large print, other languages, easy read on request"
+   ],
+   "furniture": [
+    "Body text 12pt minimum",
+    "Headings 16pt minimum",
+    "One column, 60 to 70 characters",
+    "No folio unless over 4 pages"
+   ],
+   "evidence": "Reading level checked (target school year 6 to 8); every number as a natural frequency; no instruction that depends on clinical knowledge.",
+   "gates": [
+    "Body 12pt or larger",
+    "Reading level at or below grade 8",
+    "Red flags in a bordered stop callout",
+    "Every instruction actionable",
+    "Contact numbers current"
+   ],
+   "sources": [
+    "https://www.nhs.uk/",
+    "https://www.plainenglish.co.uk/"
+   ]
+  },
+  {
+   "id": "product-prd",
+   "title": "Product requirements document",
+   "field": "Product and design",
+   "use": "Agree what is being built, for whom, and how success is measured, before design starts.",
+   "reader": "Engineering, design, data and the approving product lead.",
+   "pages": "6-12",
+   "words": 3500,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, version, owner, status, date",
+    "One-paragraph summary",
+    "Decision requested, if approval is needed"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Problem",
+     "job": "The user problem, evidenced.",
+     "words": 400,
+     "fill": "Who has it, how often, what it costs them, and the evidence (research, tickets, data)."
+    },
+    {
+     "n": "2",
+     "h": "Goals and success metrics",
+     "job": "What changes if this works.",
+     "words": 300,
+     "fill": "One primary metric with a baseline and a target; two guardrail metrics that must not get worse."
+    },
+    {
+     "n": "3",
+     "h": "Non-goals",
+     "job": "What this release will not do.",
+     "words": 200,
+     "fill": "Explicit, because scope creep starts here."
+    },
+    {
+     "n": "4",
+     "h": "Users and use cases",
+     "job": "Who exactly, doing what exactly.",
+     "words": 600,
+     "fill": "Two or three personas with the job to be done; the primary flow; edge cases that must not break."
+    },
+    {
+     "n": "5",
+     "h": "Requirements",
+     "job": "Numbered, testable, prioritised.",
+     "words": 1200,
+     "fill": "Must, should, could. Each requirement one sentence, testable, with an ID for traceability to tests."
+    },
+    {
+     "n": "6",
+     "h": "Experience",
+     "job": "What the user sees, at the level of flow not pixels.",
+     "words": 600,
+     "fill": "Flow diagram, states (empty, loading, error, success), copy for the critical messages."
+    },
+    {
+     "n": "7",
+     "h": "Dependencies and constraints",
+     "job": "What this needs from elsewhere.",
+     "words": 300,
+     "fill": "Systems, teams, legal, data, platform versions, accessibility requirements."
+    },
+    {
+     "n": "8",
+     "h": "Launch and measurement",
+     "job": "How it gets out and how you will know.",
+     "words": 400,
+     "fill": "Rollout, flags, instrumentation events, review date."
+    },
+    {
+     "n": "9",
+     "h": "Open questions",
+     "job": "What is not settled.",
+     "words": 200,
+     "fill": "Question, owner, deadline."
+    }
+   ],
+   "back": [
+    "Appendix: research links, technical notes, competitive references"
+   ],
+   "furniture": [
+    "Version and status in the running head",
+    "Folio bottom right",
+    "Requirement IDs in the margin"
+   ],
+   "evidence": "Every requirement testable; every metric has a baseline and a source; every user claim traced to research or data, not to opinion.",
+   "gates": [
+    "Primary metric has a baseline and a target",
+    "Non-goals stated",
+    "Every requirement has an ID and is testable",
+    "Edge states designed",
+    "Open questions owned"
+   ],
+   "sources": [
+    "https://www.atlassian.com/agile",
+    "https://www.nngroup.com/articles/"
+   ]
+  },
+  {
+   "id": "product-ux-research-report",
+   "title": "UX research report",
+   "field": "Product and design",
+   "use": "Turn sessions with users into decisions the team will act on.",
+   "reader": "Product, design and engineering, who need to know what to change.",
+   "pages": "10-20",
+   "words": 4000,
+   "style": "Corporate report",
+   "theme": "report",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, study name, date, researchers",
+    "Research questions",
+    "Method and sample in five lines",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Background and questions",
+     "job": "Why this study, and what it had to answer.",
+     "words": 300,
+     "fill": "The decision it informs, the questions, and what would change the team's mind."
+    },
+    {
+     "n": "2",
+     "h": "Method",
+     "job": "How the sessions ran.",
+     "words": 600,
+     "fill": "Design, tasks, prototype or product version, participants and recruitment, session length, analysis method, limitations."
+    },
+    {
+     "n": "3",
+     "h": "Participants",
+     "job": "Who was studied.",
+     "words": 200,
+     "fill": "A table: ID, segment, relevant experience, date. No names, no identifying detail."
+    },
+    {
+     "n": "4",
+     "h": "Findings",
+     "job": "Each finding an assertion with evidence and severity.",
+     "words": 1800,
+     "fill": "Finding, evidence (quotes with participant IDs, observed behaviour, task metrics), severity (blocks the task, slows it, annoys), and confidence."
+    },
+    {
+     "n": "5",
+     "h": "Recommendations",
+     "job": "What to change, ranked.",
+     "words": 800,
+     "fill": "Each tied to a finding, with the expected effect and the effort. Distinguish fix now, test next, monitor."
+    },
+    {
+     "n": "6",
+     "h": "Limitations",
+     "job": "What this study cannot support.",
+     "words": 200,
+     "fill": "Sample, prototype fidelity, task artefact, timing."
+    }
+   ],
+   "back": [
+    "Appendix: discussion guide, task list, raw severity table, recordings index"
+   ],
+   "furniture": [
+    "Finding number in the running head",
+    "Folio bottom right",
+    "Quotes in a tinted panel with the participant ID"
+   ],
+   "evidence": "Every finding cites at least two participants or a measured task metric; quotes verbatim and attributed by ID; no recommendation without a finding.",
+   "gates": [
+    "Each research question answered",
+    "Every finding has evidence and a severity",
+    "Recommendations ranked",
+    "Participant IDs used, no names",
+    "Limitations stated"
+   ],
+   "sources": [
+    "https://www.nngroup.com/articles/",
+    "https://diataxis.fr/"
+   ]
+  },
+  {
+   "id": "product-brand-guidelines",
+   "title": "Brand guidelines",
+   "field": "Product and design",
+   "use": "Let anyone produce work that looks like it came from the same organisation.",
+   "reader": "Designers, agencies, developers, and anyone making a slide.",
+   "pages": "15-40",
+   "words": 3000,
+   "style": "Annual report",
+   "theme": "editorial",
+   "page": "A4 portrait, 3mm bleed",
+   "front": [
+    "Cover with the mark",
+    "Version and date",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "The idea",
+     "job": "What the brand is for, in one page.",
+     "words": 200,
+     "fill": "Positioning in one sentence, three personality traits, and the tone that follows."
+    },
+    {
+     "n": "2",
+     "h": "The mark",
+     "job": "How to use it and how not to.",
+     "words": 500,
+     "fill": "Primary, secondary and single-colour versions; clear space measured in a unit derived from the mark; minimum size in mm and px; placement; the do-not grid with six real misuses."
+    },
+    {
+     "n": "3",
+     "h": "Colour",
+     "job": "Exact values, and the rules.",
+     "words": 400,
+     "fill": "Primary, secondary, neutrals; HEX, RGB, CMYK and a spot name; contrast pairs that are approved; tints allowed and banned."
+    },
+    {
+     "n": "4",
+     "h": "Typography",
+     "job": "Which faces, which sizes, which spacing.",
+     "words": 400,
+     "fill": "Families with licence notes, the scale, weights allowed, fallbacks, and what never to do."
+    },
+    {
+     "n": "5",
+     "h": "Layout",
+     "job": "The grid and the page.",
+     "words": 400,
+     "fill": "Grid, margins, spacing scale, image ratios, corner radius, elevation if any."
+    },
+    {
+     "n": "6",
+     "h": "Imagery",
+     "job": "What to show and what not to.",
+     "words": 300,
+     "fill": "Subject, treatment, cropping, and the stock imagery that is banned."
+    },
+    {
+     "n": "7",
+     "h": "Voice",
+     "job": "How the organisation sounds.",
+     "words": 400,
+     "fill": "Three principles, with a do and a do-not example for each, in real sentences."
+    },
+    {
+     "n": "8",
+     "h": "Applications",
+     "job": "The rules applied.",
+     "words": 400,
+     "fill": "Letterhead, slide, social post, signage, email signature, each with a measured specification."
+    }
+   ],
+   "back": [
+    "Asset index and download links",
+    "Licence notes for fonts and images",
+    "Change log"
+   ],
+   "furniture": [
+    "Section tab in the outer margin",
+    "Folio bottom outer",
+    "Specimen pages on the tint"
+   ],
+   "evidence": "Every colour has four values and a contrast note; every rule has a visual example; every font has a licence status.",
+   "gates": [
+    "Every colour has HEX, RGB, CMYK and spot",
+    "Clear space defined in a measured unit",
+    "Minimum sizes in mm and px",
+    "Do-not examples present",
+    "Font licences stated"
+   ],
+   "sources": [
+    "https://m3.material.io/",
+    "https://designsystem.digital.gov/"
+   ]
+  },
+  {
+   "id": "product-design-system-doc",
+   "title": "Design system documentation",
+   "field": "Product and design",
+   "use": "Let a team build consistent interfaces without asking a designer every time.",
+   "reader": "Front-end engineers and designers, and new joiners.",
+   "pages": "20-60",
+   "words": 6000,
+   "style": "Datasheet",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title, version, last updated",
+    "What the system covers and what it does not",
+    "How to contribute"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Principles",
+     "job": "The four or five rules that settle arguments.",
+     "words": 300,
+     "fill": "Each principle with a consequence: what it makes you do."
+    },
+    {
+     "n": "2",
+     "h": "Tokens",
+     "job": "The single source of truth.",
+     "words": 800,
+     "fill": "Colour, type, spacing, radius, elevation, motion. Name, value, and where it is used. Every token with a contrast note if it carries text."
+    },
+    {
+     "n": "3",
+     "h": "Foundations",
+     "job": "Type, colour, layout, iconography.",
+     "words": 800,
+     "fill": "The scale, the palette, the grid, the icon grid and stroke."
+    },
+    {
+     "n": "4",
+     "h": "Components",
+     "job": "One entry per component, same structure.",
+     "words": 3000,
+     "fill": "Anatomy diagram; variants and states (default, hover, focus, active, disabled, loading, error, empty); sizes; content rules; accessibility notes; do and do-not."
+    },
+    {
+     "n": "5",
+     "h": "Patterns",
+     "job": "How components combine.",
+     "words": 800,
+     "fill": "Forms, tables, navigation, empty states, errors, notifications."
+    },
+    {
+     "n": "6",
+     "h": "Accessibility",
+     "job": "The requirements, not the aspiration.",
+     "words": 400,
+     "fill": "Focus order, labels, contrast, target size, motion, screen reader notes per component."
+    },
+    {
+     "n": "7",
+     "h": "Contribution",
+     "job": "How to add or change something.",
+     "words": 300,
+     "fill": "Proposal, review criteria, deprecation policy, versioning."
+    }
+   ],
+   "back": [
+    "Appendix: token table in full, changelog, migration notes"
+   ],
+   "furniture": [
+    "Component name in the running head",
+    "Folio bottom right",
+    "Anatomy diagrams at a fixed scale"
+   ],
+   "evidence": "Every component states its states and its accessibility behaviour; every token value is the implementation value, not an approximation.",
+   "gates": [
+    "Every component lists all states",
+    "Accessibility note per component",
+    "Tokens match the code",
+    "Do-not examples present",
+    "Changelog current"
+   ],
+   "sources": [
+    "https://designsystem.digital.gov/",
+    "https://m3.material.io/",
+    "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+   ]
+  },
+  {
+   "id": "editorial-longform-feature",
+   "title": "Longform feature",
+   "field": "Editorial and publishing",
+   "use": "Carry a reader through a story or an argument for twenty minutes.",
+   "reader": "A general but intelligent reader who chose to read it.",
+   "pages": "6-15",
+   "words": 4000,
+   "style": "Magazine",
+   "theme": "editorial",
+   "page": "A4 portrait, 3 columns, bleed",
+   "front": [
+    "Headline, standfirst (one sentence), byline, date",
+    "A full-bleed opener image or a pull quote"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Lede",
+     "job": "Earn the next paragraph.",
+     "words": 150,
+     "fill": "A scene, a fact or a question. No throat clearing, no 'in recent years'."
+    },
+    {
+     "n": "2",
+     "h": "Nut graf",
+     "job": "Tell the reader what the piece argues and why now.",
+     "words": 120,
+     "fill": "The stakes in three sentences."
+    },
+    {
+     "n": "3",
+     "h": "Body sections",
+     "job": "Three to six movements, each with a subject.",
+     "words": 3000,
+     "fill": "Report, evidence, scene, quote. Each section advances the argument; subheads every 400 to 600 words."
+    },
+    {
+     "n": "4",
+     "h": "Kicker",
+     "job": "Land it.",
+     "words": 200,
+     "fill": "Return to the opening image or pose the next question. No summary of what was just read."
+    }
+   ],
+   "back": [
+    "Fact box or timeline",
+    "Methodology note if data-driven",
+    "Author bio"
+   ],
+   "furniture": [
+    "Running head with the section",
+    "Folio outer bottom",
+    "Drop cap on the first paragraph",
+    "Pull quotes at 1.6x body"
+   ],
+   "evidence": "Every factual claim attributed in the text; every number sourced; quotes verbatim and on the record unless stated.",
+   "gates": [
+    "Standfirst states the argument",
+    "Subheads every 400 to 600 words",
+    "Every fact attributed",
+    "No paragraph over 120 words",
+    "Kicker does not summarise"
+   ],
+   "sources": [
+    "https://www.chicagomanualofstyle.org/",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  },
+  {
+   "id": "editorial-book-proposal",
+   "title": "Non-fiction book proposal",
+   "field": "Editorial and publishing",
+   "use": "Sell the book before it is written.",
+   "reader": "An acquisitions editor, then a sales and marketing meeting.",
+   "pages": "15-30",
+   "words": 6000,
+   "style": "Monograph",
+   "theme": "book",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Title and subtitle",
+    "Author name and platform numbers",
+    "One-page overview",
+    "Contents"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Overview",
+     "job": "The book in 400 words.",
+     "words": 400,
+     "fill": "The argument, why it is new, who it is for, why you are the person to write it."
+    },
+    {
+     "n": "2",
+     "h": "The market",
+     "job": "Who buys it and what else they buy.",
+     "words": 700,
+     "fill": "Audience segments with size evidence, comparable titles with publication year and sales where known, and the gap."
+    },
+    {
+     "n": "3",
+     "h": "Competing titles",
+     "job": "A table that shows the space.",
+     "words": 400,
+     "fill": "Title, author, publisher, year, angle, what it misses."
+    },
+    {
+     "n": "4",
+     "h": "Table of contents",
+     "job": "Chapter by chapter, with a paragraph each.",
+     "words": 1200,
+     "fill": "Chapter title, the argument of that chapter, and its length."
+    },
+    {
+     "n": "5",
+     "h": "Sample chapter",
+     "job": "The writing itself.",
+     "words": 2500,
+     "fill": "The chapter that best shows the voice and the argument. Usually the introduction or chapter one."
+    },
+    {
+     "n": "6",
+     "h": "Author",
+     "job": "Why you, and who will hear about it.",
+     "words": 400,
+     "fill": "Biography, relevant expertise, platform (audience numbers, speaking, media), and what you will do to promote it."
+    },
+    {
+     "n": "7",
+     "h": "Practicalities",
+     "job": "Length, delivery, and what you need.",
+     "words": 200,
+     "fill": "Word count, delivery date, artwork, permissions, index."
+    }
+   ],
+   "back": [
+    "Appendix: full outline, research notes, endorsements"
+   ],
+   "furniture": [
+    "Author name in the running head",
+    "Folio bottom right",
+    "Sample chapter in the body face at book size"
+   ],
+   "evidence": "Every market claim sourced; comparable sales figures dated and attributed; platform numbers from the actual accounts with the date.",
+   "gates": [
+    "Overview under 500 words",
+    "Competing titles table complete",
+    "Every chapter has a paragraph",
+    "Sample chapter present",
+    "Platform numbers dated"
+   ],
+   "sources": [
+    "https://www.chicagomanualofstyle.org/"
+   ]
+  },
+  {
+   "id": "personal-cv",
+   "title": "CV or resume",
+   "field": "Personal and education",
+   "use": "Get a specific reader to shortlist you in under a minute.",
+   "reader": "A recruiter skimming, then a hiring manager reading for evidence.",
+   "pages": "1-2",
+   "words": 700,
+   "style": "Datasheet",
+   "theme": "paper",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Name, one line of contact details, portfolio or GitHub link",
+    "A three-line summary aimed at the target role"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Summary",
+     "job": "Who you are and what you do, for this role.",
+     "words": 60,
+     "fill": "Role, years, domain, and the one thing you are known for. No adjectives."
+    },
+    {
+     "n": "2",
+     "h": "Experience",
+     "job": "Evidence, newest first.",
+     "words": 400,
+     "fill": "Role, organisation, dates. Three to five bullets each: action, method, measured outcome. Start with the verb; end with the number."
+    },
+    {
+     "n": "3",
+     "h": "Selected projects",
+     "job": "Work that proves the claim.",
+     "words": 150,
+     "fill": "Two or three projects with the problem, what you built, and the result. Link to the artefact."
+    },
+    {
+     "n": "4",
+     "h": "Skills",
+     "job": "Tools and methods, honestly graded.",
+     "words": 60,
+     "fill": "Grouped, no bars or stars. Only what you would defend in an interview."
+    },
+    {
+     "n": "5",
+     "h": "Education and certifications",
+     "job": "Qualification, institution, year.",
+     "words": 60,
+     "fill": "Reverse chronological. Include relevant coursework only if early career."
+    }
+   ],
+   "back": [
+    "Optional: publications, talks, open source"
+   ],
+   "furniture": [
+    "Name and contact in the running head on page 2",
+    "No folio on page 1",
+    "One column, 10pt minimum, 1.3 leading"
+   ],
+   "evidence": "Every bullet has an outcome with a number; every number defensible in an interview; dates continuous and honest.",
+   "gates": [
+    "One or two pages",
+    "Every role has dates",
+    "Bullets lead with verbs and end with outcomes",
+    "No skill bar graphics",
+    "Text selectable and ATS-readable (no text in images)"
+   ],
+   "sources": [
+    "https://learn.microsoft.com/en-us/style-guide/welcome/",
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+   ]
+  },
+  {
+   "id": "personal-portfolio-case-study",
+   "title": "Portfolio case study",
+   "field": "Personal and education",
+   "use": "Show how you think, not just what it looked like at the end.",
+   "reader": "A hiring manager or client deciding whether to work with you.",
+   "pages": "4-8",
+   "words": 1200,
+   "style": "Portfolio",
+   "theme": "editorial",
+   "page": "A4 portrait, 3 columns",
+   "front": [
+    "Project name, your role, dates, team",
+    "One image that shows the outcome",
+    "A one-sentence result with a number"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Context",
+     "job": "What the situation was.",
+     "words": 150,
+     "fill": "The client or product, the constraint, and why it mattered."
+    },
+    {
+     "n": "2",
+     "h": "Problem",
+     "job": "The problem, precisely framed.",
+     "words": 150,
+     "fill": "What was failing, for whom, with evidence if you have it."
+    },
+    {
+     "n": "3",
+     "h": "My role",
+     "job": "What you actually did.",
+     "words": 100,
+     "fill": "Scope, team size, your decisions versus the team's. Be exact; overclaiming is the fastest way to fail the interview."
+    },
+    {
+     "n": "4",
+     "h": "Process",
+     "job": "The decisions, with the alternatives.",
+     "words": 400,
+     "fill": "Three to five decision points: the option chosen, the option rejected, and why. Include the dead ends that taught you something."
+    },
+    {
+     "n": "5",
+     "h": "Outcome",
+     "job": "What changed, measured.",
+     "words": 200,
+     "fill": "The result with a number and its source; what shipped; what you would do differently."
+    },
+    {
+     "n": "6",
+     "h": "Reflection",
+     "job": "What you took from it.",
+     "words": 100,
+     "fill": "One specific lesson, not a platitude."
+    }
+   ],
+   "back": [
+    "Credits and collaborators",
+    "Links to the live artefact"
+   ],
+   "furniture": [
+    "Project name in the running head",
+    "Folio outer bottom",
+    "Images at consistent ratios, full column or full bleed"
+   ],
+   "evidence": "Every result number sourced (analytics, client figure, or your own measurement, stated); every image credited; role stated precisely.",
+   "gates": [
+    "Result has a number and a source",
+    "Role stated without overclaiming",
+    "At least one rejected alternative per decision",
+    "Images at consistent ratio",
+    "No more than 8 pages"
+   ],
+   "sources": [
+    "https://www.nngroup.com/articles/",
+    "https://www.chicagomanualofstyle.org/"
+   ]
+  },
+  {
+   "id": "edu-course-pack",
+   "title": "Course pack or syllabus",
+   "field": "Personal and education",
+   "use": "Tell a student what they will be able to do, how they will be assessed, and what to do each week.",
+   "reader": "Students on day one, then weekly; and an accreditor.",
+   "pages": "6-15",
+   "words": 3000,
+   "style": "Manual",
+   "theme": "brief",
+   "page": "A4 portrait, 1 column",
+   "front": [
+    "Course title, code, term, credits, instructor and contact",
+    "Meeting times and rooms",
+    "One-paragraph course description"
+   ],
+   "sections": [
+    {
+     "n": "1",
+     "h": "Learning outcomes",
+     "job": "What a student can do at the end, measurably.",
+     "words": 200,
+     "fill": "Four to six outcomes, each with an action verb at the right level (define, apply, analyse, evaluate, design), each mapped to an assessment."
+    },
+    {
+     "n": "2",
+     "h": "Schedule",
+     "job": "The term at a glance.",
+     "words": 800,
+     "fill": "A table: week, date, topic, reading, assessment due. Every session has a topic and a reading."
+    },
+    {
+     "n": "3",
+     "h": "Assessment",
+     "job": "How the grade is built.",
+     "words": 600,
+     "fill": "Components with weights, the rubric for each, deadlines, late policy, resubmission rules, and the mapping from outcomes to assessments."
+    },
+    {
+     "n": "4",
+     "h": "Readings and resources",
+     "job": "What to get and when.",
+     "words": 300,
+     "fill": "Required and optional, with editions and library access; what must be read before which session."
+    },
+    {
+     "n": "5",
+     "h": "Policies",
+     "job": "The rules students will ask about.",
+     "words": 400,
+     "fill": "Attendance, academic integrity, accessibility and accommodations, communication expectations, AI use."
+    },
+    {
+     "n": "6",
+     "h": "Support",
+     "job": "Where to get help.",
+     "words": 200,
+     "fill": "Office hours, tutoring, wellbeing, disability services, with locations and links."
+    }
+   ],
+   "back": [
+    "Appendix: full assignment briefs, rubrics, reading list with citations"
+   ],
+   "furniture": [
+    "Course code in the running head",
+    "Folio bottom right",
+    "Schedule as a full-width table with repeating header"
+   ],
+   "evidence": "Every outcome mapped to an assessment; every weight sums to 100; every deadline in the schedule matches the assessment section.",
+   "gates": [
+    "Outcomes are measurable",
+    "Outcome to assessment mapping complete",
+    "Weights sum to 100",
+    "Schedule and deadlines agree",
+    "Accessibility statement present"
+   ],
+   "sources": [
+    "https://www.cmu.edu/teaching/",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/oecd-style-guide-fourth-edition_c090cd0c/2ca15c7e-en.pdf"
+   ]
+  }
+ ]
+}

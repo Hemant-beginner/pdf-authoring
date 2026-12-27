@@ -1,0 +1,60 @@
+{
+ "file": "/workspace/pdf-authoring/examples/style-sampler/Style-Sampler.pdf",
+ "pages": 16,
+ "words": 2798,
+ "gates": [
+  {
+   "gate": "1 geometry",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "2 fonts",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "3 text",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "4 margins",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "5 collisions",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "6 headings",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "7 nav/contents",
+   "status": "PASS",
+   "detail": [
+    "10 entries match the pagination"
+   ]
+  },
+  {
+   "gate": "8 images",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "9 metadata",
+   "status": "PASS",
+   "detail": []
+  },
+  {
+   "gate": "10 validity",
+   "status": "PASS",
+   "detail": []
+  }
+ ],
+ "status": "PASS"
+}

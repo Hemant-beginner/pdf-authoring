@@ -1,0 +1,97 @@
+{
+  "name": "book",
+  "style": "monograph",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait",
+    "margin": {
+      "top": 24,
+      "right": 26,
+      "bottom": 30,
+      "left": 22,
+      "gutter": 8
+    },
+    "bleed": 0
+  },
+  "grid": {
+    "columns": 1,
+    "gutter_mm": 6,
+    "baseline_mm": 4.6
+  },
+  "type": {
+    "body_pt": 11,
+    "ratio": 1.333,
+    "body_leading": 1.5,
+    "measure_ch": 64,
+    "families": {
+      "body": "Source Serif 4",
+      "label": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "display": 44,
+      "h1": 26,
+      "h2": 19.5,
+      "h3": 14.6,
+      "h4": 11.5,
+      "body": 11,
+      "small": 9.5,
+      "micro": 8.5
+    }
+  },
+  "colour": {
+    "paper": "#FFFFFF",
+    "ink": "#1A1614",
+    "ink2": "#3D3733",
+    "ink3": "#5F5852",
+    "rule": "#D9D2C7",
+    "tint": "#F7F4EE",
+    "primary": "#621D1C",
+    "h2": "#621D1C",
+    "h3": "#803F3B",
+    "link": "#6B1E1D",
+    "cover_bg": "#1A1614",
+    "cover_ink": "#F7F3EC",
+    "status": {
+      "info": "#14568C",
+      "success": "#1F6B3A",
+      "warning": "#8A5A00",
+      "critical": "#9B1C1C"
+    },
+    "bands": [
+      {
+        "name": "1 leading",
+        "hex": "#14532D"
+      },
+      {
+        "name": "2 strong",
+        "hex": "#3F6212"
+      },
+      {
+        "name": "3 fair",
+        "hex": "#8A5A00"
+      },
+      {
+        "name": "4 weak",
+        "hex": "#9A3412"
+      },
+      {
+        "name": "5 failing",
+        "hex": "#7F1D1D"
+      }
+    ],
+    "rule_strong": "#8C7C7A"
+  },
+  "hierarchy": {
+    "h1": "ink",
+    "h2": "h2",
+    "h3": "h3",
+    "h4": "ink",
+    "h5": "ink3"
+  },
+  "furniture": {
+    "running_head": "recto: chapter title, verso: book title",
+    "folio": "outer bottom, 9pt",
+    "rules": "hairline under running head"
+  }
+}

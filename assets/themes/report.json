@@ -1,0 +1,97 @@
+{
+  "name": "report",
+  "style": "corporate-report",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait",
+    "margin": {
+      "top": 22,
+      "right": 20,
+      "bottom": 26,
+      "left": 20,
+      "gutter": 6
+    },
+    "bleed": 0
+  },
+  "grid": {
+    "columns": 1,
+    "gutter_mm": 6,
+    "baseline_mm": 4.2
+  },
+  "type": {
+    "body_pt": 10,
+    "ratio": 1.25,
+    "body_leading": 1.45,
+    "measure_ch": 66,
+    "families": {
+      "body": "Source Serif 4",
+      "label": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "display": 34,
+      "h1": 21.25,
+      "h2": 17,
+      "h3": 13.6,
+      "h4": 11.25,
+      "body": 10,
+      "small": 9,
+      "micro": 8
+    }
+  },
+  "colour": {
+    "paper": "#FFFFFF",
+    "ink": "#14181C",
+    "ink2": "#39424A",
+    "ink3": "#5B656D",
+    "rule": "#D5D9DD",
+    "tint": "#F3F5F6",
+    "primary": "#0B425C",
+    "h2": "#0B425C",
+    "h3": "#2C5E7A",
+    "link": "#075475",
+    "cover_bg": "#12313F",
+    "cover_ink": "#FFFFFF",
+    "status": {
+      "info": "#14568C",
+      "success": "#1F6B3A",
+      "warning": "#8A5A00",
+      "critical": "#9B1C1C"
+    },
+    "bands": [
+      {
+        "name": "1 leading",
+        "hex": "#14532D"
+      },
+      {
+        "name": "2 strong",
+        "hex": "#3F6212"
+      },
+      {
+        "name": "3 fair",
+        "hex": "#8A5A00"
+      },
+      {
+        "name": "4 weak",
+        "hex": "#9A3412"
+      },
+      {
+        "name": "5 failing",
+        "hex": "#7F1D1D"
+      }
+    ],
+    "rule_strong": "#75828B"
+  },
+  "hierarchy": {
+    "h1": "ink",
+    "h2": "h2",
+    "h3": "h3",
+    "h4": "ink",
+    "h5": "ink3"
+  },
+  "furniture": {
+    "running_head": "left: section number and title, right: document short name",
+    "folio": "outer bottom",
+    "rules": "0.6pt rule above folio"
+  }
+}

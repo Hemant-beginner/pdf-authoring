@@ -1,0 +1,11 @@
+## Making a PDF in this repository
+
+Before creating, formatting or redesigning any PDF, read `pdf-authoring/SKILL.md` (or `skills/pdf-authoring/SKILL.md` if the skill lives there) and follow its pipeline. In short:
+
+1. Pick a template from `templates/templates.json` and a theme from `assets/themes/`. Do not start from a blank page with default CSS.
+2. Write the content into the template's section skeleton, to the word budgets.
+3. Build with `python3 scripts/build.py <input.html> --theme <theme.json> --out <out.pdf> --toc --bookmarks --check`.
+4. Fix any gate failure by changing the page, never the threshold.
+5. Look at every page as an image before delivering.
+
+Non-negotiables: A4 unless the audience says otherwise, body 9.5pt or larger with 1.40 leading and a 45 to 90 character measure, every heading level distinguishable without colour, one accent hue, measured contrast, fonts embedded, no ink in the margins, and a contents page with real page numbers for anything over eight pages.

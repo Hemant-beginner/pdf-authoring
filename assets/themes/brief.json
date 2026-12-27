@@ -1,0 +1,97 @@
+{
+  "name": "brief",
+  "style": "policy-brief",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait",
+    "margin": {
+      "top": 16,
+      "right": 18,
+      "bottom": 18,
+      "left": 18,
+      "gutter": 0
+    },
+    "bleed": 0
+  },
+  "grid": {
+    "columns": 2,
+    "gutter_mm": 8,
+    "baseline_mm": 4.2
+  },
+  "type": {
+    "body_pt": 10,
+    "ratio": 1.2,
+    "body_leading": 1.42,
+    "measure_ch": 62,
+    "families": {
+      "body": "Inter",
+      "label": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "display": 26,
+      "h1": 18,
+      "h2": 13,
+      "h3": 11,
+      "h4": 10,
+      "body": 10,
+      "small": 9,
+      "micro": 8
+    }
+  },
+  "colour": {
+    "paper": "#FFFFFF",
+    "ink": "#101418",
+    "ink2": "#333A42",
+    "ink3": "#565E66",
+    "rule": "#C8D0DC",
+    "tint": "#EEF2F8",
+    "primary": "#0C3965",
+    "h2": "#0C3965",
+    "h3": "#2D5786",
+    "link": "#17497B",
+    "cover_bg": "#101418",
+    "cover_ink": "#FFFFFF",
+    "status": {
+      "info": "#14568C",
+      "success": "#1F6B3A",
+      "warning": "#8A5A00",
+      "critical": "#9B1C1C"
+    },
+    "bands": [
+      {
+        "name": "1 leading",
+        "hex": "#14532D"
+      },
+      {
+        "name": "2 strong",
+        "hex": "#3F6212"
+      },
+      {
+        "name": "3 fair",
+        "hex": "#8A5A00"
+      },
+      {
+        "name": "4 weak",
+        "hex": "#9A3412"
+      },
+      {
+        "name": "5 failing",
+        "hex": "#7F1D1D"
+      }
+    ],
+    "rule_strong": "#78818C"
+  },
+  "hierarchy": {
+    "h1": "ink",
+    "h2": "h2",
+    "h3": "h3",
+    "h4": "ink",
+    "h5": "ink3"
+  },
+  "furniture": {
+    "running_head": "none, the brief is two pages",
+    "folio": "none on page one",
+    "rules": "rule under the masthead"
+  }
+}
