@@ -10,6 +10,7 @@ Chromium 159; run it again after any engine upgrade.
 """
 from __future__ import annotations
 import os, re, subprocess, sys, tempfile
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -40,10 +41,12 @@ h2 { string-set: sect content(); }
 
 
 def render(chrome, html, pdf):
-    subprocess.run([chrome, "--headless", "--disable-gpu", "--no-sandbox",
-                    "--no-pdf-header-footer", f"--print-to-pdf={pdf}",
-                    "--virtual-time-budget=4000", f"file://{html}"],
-                   capture_output=True, timeout=120)
+    cmd = [chrome, "--headless", "--disable-gpu"]
+    if (hasattr(os, "geteuid") and os.geteuid() == 0) or os.environ.get("PDF_AUTHORING_NO_SANDBOX") == "1":
+        cmd.append("--no-sandbox")
+    cmd.extend(["--no-pdf-header-footer", f"--print-to-pdf={pdf}",
+                "--virtual-time-budget=4000", Path(html).resolve().as_uri()])
+    subprocess.run(cmd, capture_output=True, timeout=120)
 
 
 def main() -> int:

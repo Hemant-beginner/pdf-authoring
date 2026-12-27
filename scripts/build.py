@@ -19,6 +19,7 @@ read back out of the rendered file.  Measured on Chromium 159, 2026-12-28.
 """
 from __future__ import annotations
 import argparse, base64, json, os, re, shutil, subprocess, sys, tempfile
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -26,8 +27,22 @@ ROOT = os.path.dirname(HERE)
 # ---------------------------------------------------------------- environment
 
 def find_chrome() -> str | None:
-    for name in (os.environ.get("CHROME"), "google-chrome", "chromium", "chromium-browser",
-                 "google-chrome-stable", "chrome", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"):
+    candidates = [
+        os.environ.get("CHROME"),
+        "google-chrome", "chromium", "chromium-browser",
+        "google-chrome-stable", "chrome", "msedge",
+        "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+    ]
+    if sys.platform == "win32":
+        for root in (os.environ.get("PROGRAMFILES"), os.environ.get("PROGRAMFILES(X86)"), os.environ.get("LOCALAPPDATA")):
+            if root:
+                candidates.extend([
+                    os.path.join(root, "Google", "Chrome", "Application", "chrome.exe"),
+                    os.path.join(root, "Microsoft", "Edge", "Application", "msedge.exe"),
+                    os.path.join(root, "BraveSoftware", "Brave-Browser", "Application", "brave.exe"),
+                ])
+    for name in candidates:
         if not name:
             continue
         p = shutil.which(name) or (name if os.path.exists(name) else None)
@@ -233,10 +248,15 @@ def locate(pdf_path: str, hs: list[dict], sizes: list[float]) -> tuple[dict, dic
 # ---------------------------------------------------------------- render
 
 def render(chrome: str, html_path: str, pdf_path: str, extra: list[str] | None = None) -> None:
-    cmd = [chrome, "--headless", "--disable-gpu", "--no-sandbox", "--allow-file-access-from-files",
-           "--no-pdf-header-footer", f"--print-to-pdf={pdf_path}",
-           "--virtual-time-budget=8000", "--run-all-compositor-stages-before-draw",
-           f"file://{os.path.abspath(html_path)}"]
+    cmd = [chrome, "--headless", "--disable-gpu"]
+    if (hasattr(os, "geteuid") and os.geteuid() == 0) or os.environ.get("PDF_AUTHORING_NO_SANDBOX") == "1":
+        cmd.append("--no-sandbox")
+    cmd.extend([
+        "--allow-file-access-from-files",
+        "--no-pdf-header-footer", f"--print-to-pdf={pdf_path}",
+        "--virtual-time-budget=8000", "--run-all-compositor-stages-before-draw",
+        Path(html_path).resolve().as_uri(),
+    ])
     if extra:
         cmd += extra
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
@@ -287,7 +307,7 @@ def add_outline_and_meta(pdf_path: str, hs: list[dict], pages: dict, info: dict)
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("html")
+    ap.add_argument("html", nargs="?")
     ap.add_argument("--theme", default=os.path.join(ROOT, "assets/themes/report.json"))
     ap.add_argument("--out", default=None)
     ap.add_argument("--toc", action="store_true", help="fill the contents page with real page numbers")
@@ -298,14 +318,18 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.doctor:
         return doctor()
+    if not a.html:
+        ap.error("the following arguments are required: html")
 
     chrome = find_chrome()
     if not chrome:
         raise SystemExit("no chromium binary found; run --doctor")
 
     out = a.out or os.path.splitext(a.html)[0] + ".pdf"
-    theme = json.load(open(a.theme))
-    src = open(a.html, encoding="utf-8").read()
+    with open(a.theme, encoding="utf-8") as f:
+        theme = json.load(f)
+    with open(a.html, encoding="utf-8") as f:
+        src = f.read()
     info = doc_info(src)
     hs = headings(src)
 
